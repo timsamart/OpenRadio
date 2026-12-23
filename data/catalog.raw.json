@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T11:34:51.128Z",
+  "generated": "2026-12-23T11:27:49.226Z",
   "stations": [
     {
       "id": "pepper-96-6",
@@ -31,7 +31,7 @@
           "priority": 2
         }
       ],
-      "popularity": 136,
+      "popularity": 154,
       "featured": false
     },
     {
@@ -55,85 +55,7 @@
           "priority": 1
         }
       ],
-      "popularity": 96,
-      "featured": false
-    },
-    {
-      "id": "vanilla-radio-deep-flavors",
-      "name": "Vanilla Radio Deep Flavors",
-      "name_el": null,
-      "aliases": [],
-      "country": "GR",
-      "city": null,
-      "genres": [
-        "international"
-      ],
-      "frequency": null,
-      "logo": "https://www.vanillaradio.com/wp-content/uploads/2016/04/vanilla-logo-300x100.png",
-      "homepage": "https://www.vanillaradio.com/",
-      "streams": [
-        {
-          "url": "https://stream.vanillaradio.com:8003/live",
-          "codec": "mp3",
-          "bitrate": 128,
-          "priority": 1
-        }
-      ],
-      "popularity": 69,
-      "featured": false
-    },
-    {
-      "id": "menta-88",
-      "name": "MENTA 88",
-      "name_el": null,
-      "aliases": [],
-      "country": "GR",
-      "city": null,
-      "genres": [
-        "international"
-      ],
-      "frequency": null,
-      "logo": "https://menta88.gr/wp-content/uploads/2021/12/-LOGO-02-2021-e1639364215612.jpg",
-      "homepage": "https://menta88.gr/",
-      "streams": [
-        {
-          "url": "https://netradio.live24.gr/menta88ath?1699021717",
-          "codec": "aac",
-          "bitrate": 192,
-          "priority": 1
-        },
-        {
-          "url": "https://netradio.live24.gr/menta88ath?1724077482",
-          "codec": "aac",
-          "bitrate": 192,
-          "priority": 2
-        }
-      ],
-      "popularity": 65,
-      "featured": false
-    },
-    {
-      "id": "psyndora-psytrance",
-      "name": "Psyndora Psytrance",
-      "name_el": null,
-      "aliases": [],
-      "country": "GR",
-      "city": null,
-      "genres": [
-        "international"
-      ],
-      "frequency": null,
-      "logo": "https://www.psyndora.com/images/favicon-192x192.png",
-      "homepage": "https://www.psyndora.com/mobile_trance.html",
-      "streams": [
-        {
-          "url": "https://cast.magicstreams.gr/sc/psyndora/stream",
-          "codec": "mp3",
-          "bitrate": 128,
-          "priority": 1
-        }
-      ],
-      "popularity": 64,
+      "popularity": 97,
       "featured": false
     },
     {
@@ -158,122 +80,7 @@
           "priority": 1
         }
       ],
-      "popularity": 60,
-      "featured": false
-    },
-    {
-      "id": "zeppelin",
-      "name": "Zeppelin",
-      "name_el": null,
-      "aliases": [],
-      "country": "GR",
-      "city": null,
-      "genres": [
-        "international"
-      ],
-      "frequency": null,
-      "logo": "https://resources.live24.gr/resources/images/stations/1e92d193-695c-4866-ac67-fe9057c584bc.png",
-      "homepage": "https://www.ertecho.gr/",
-      "streams": [
-        {
-          "url": "https://radiostreaming.ert.gr/ert-zeppelin",
-          "codec": "mp3",
-          "bitrate": 256,
-          "priority": 1
-        }
-      ],
-      "popularity": 53,
-      "featured": false
-    },
-    {
-      "id": "easy",
-      "name": "Easy",
-      "name_el": null,
-      "aliases": [
-        "Easy FM",
-        "Easy 97.2"
-      ],
-      "country": "GR",
-      "city": "Athens",
-      "genres": [
-        "international"
-      ],
-      "frequency": {
-        "value": 97.2,
-        "unit": "MHz"
-      },
-      "logo": null,
-      "homepage": "https://www.easy972.gr/",
-      "streams": [
-        {
-          "url": "https://easy972.live24.gr/easy972",
-          "codec": "mp3",
-          "bitrate": 128,
-          "priority": 1
-        },
-        {
-          "url": "https://stream.radiojar.com/cthtwxk5yvduv.mp3",
-          "codec": "mp3",
-          "bitrate": 0,
-          "priority": 2
-        }
-      ],
-      "popularity": 51,
-      "featured": false
-    },
-    {
-      "id": "mega-news-104-6",
-      "name": "Mega News",
-      "name_el": null,
-      "aliases": [],
-      "country": "GR",
-      "city": null,
-      "genres": [
-        "news-talk"
-      ],
-      "frequency": {
-        "value": 104.6,
-        "unit": "MHz"
-      },
-      "logo": "https://cdn-profiles.tunein.com/s360461/images/logod.png?t=639234200530000000",
-      "homepage": "https://www.meganews1046.gr/",
-      "streams": [
-        {
-          "url": "https://nmcdn-ea00263bf2fa4959b1207c5b169d1517.msvdn.net/icecastRelay/S92303783/lih0S0uubyJi/icecast",
-          "codec": "mp3",
-          "bitrate": 192,
-          "priority": 1
-        }
-      ],
-      "popularity": 49,
-      "featured": false
-    },
-    {
-      "id": "rock-96-9",
-      "name": "Rock",
-      "name_el": null,
-      "aliases": [],
-      "country": "GR",
-      "city": null,
-      "genres": [
-        "retro",
-        "international"
-      ],
-      "frequency": {
-        "value": 96.9,
-        "unit": "MHz"
-      },
-      "logo": "https://resources.live24.gr/resources/images/stations/fee95347-f0eb-4299-9edd-9d9b42ee23f6.png",
-      "homepage": "https://www.atticaradios.gr/rockfm969/",
-      "streams": [
-        {
-          "url": "https://az10.yesstreaming.net:8060/radio.mp3",
-          "codec": "mp3",
-          "bitrate": 320,
-          "priority": 1
-        }
-      ],
-      "popularity": 45,
+      "popularity": 77,
       "featured": false
     },
     {
@@ -309,7 +116,170 @@
           "priority": 3
         }
       ],
-      "popularity": 43,
+      "popularity": 75,
+      "featured": false
+    },
+    {
+      "id": "psyndora-psytrance",
+      "name": "Psyndora Psytrance",
+      "name_el": null,
+      "aliases": [],
+      "country": "GR",
+      "city": null,
+      "genres": [
+        "international"
+      ],
+      "frequency": null,
+      "logo": "https://www.psyndora.com/images/favicon-192x192.png",
+      "homepage": "https://www.psyndora.com/mobile_trance.html",
+      "streams": [
+        {
+          "url": "https://cast.magicstreams.gr/sc/psyndora/stream",
+          "codec": "mp3",
+          "bitrate": 128,
+          "priority": 1
+        }
+      ],
+      "popularity": 74,
+      "featured": false
+    },
+    {
+      "id": "menta-88",
+      "name": "MENTA 88",
+      "name_el": null,
+      "aliases": [],
+      "country": "GR",
+      "city": null,
+      "genres": [
+        "international"
+      ],
+      "frequency": null,
+      "logo": "https://menta88.gr/wp-content/uploads/2021/12/-LOGO-02-2021-e1639364215612.jpg",
+      "homepage": "https://menta88.gr/",
+      "streams": [
+        {
+          "url": "https://netradio.live24.gr/menta88ath?1699021717",
+          "codec": "aac",
+          "bitrate": 192,
+          "priority": 1
+        },
+        {
+          "url": "https://netradio.live24.gr/menta88ath?1738173139",
+          "codec": "aac",
+          "bitrate": 192,
+          "priority": 2
+        }
+      ],
+      "popularity": 70,
+      "featured": false
+    },
+    {
+      "id": "vanilla-radio-deep-flavors",
+      "name": "Vanilla Radio Deep Flavors",
+      "name_el": null,
+      "aliases": [],
+      "country": "GR",
+      "city": null,
+      "genres": [
+        "international"
+      ],
+      "frequency": null,
+      "logo": "https://www.vanillaradio.com/wp-content/uploads/2016/04/vanilla-logo-300x100.png",
+      "homepage": "https://www.vanillaradio.com/",
+      "streams": [
+        {
+          "url": "https://stream.vanillaradio.com:8003/live",
+          "codec": "mp3",
+          "bitrate": 128,
+          "priority": 1
+        }
+      ],
+      "popularity": 64,
+      "featured": false
+    },
+    {
+      "id": "rock-96-9",
+      "name": "Rock",
+      "name_el": null,
+      "aliases": [],
+      "country": "GR",
+      "city": null,
+      "genres": [
+        "retro",
+        "international"
+      ],
+      "frequency": {
+        "value": 96.9,
+        "unit": "MHz"
+      },
+      "logo": "https://resources.live24.gr/resources/images/stations/fee95347-f0eb-4299-9edd-9d9b42ee23f6.png",
+      "homepage": "https://www.atticaradios.gr/rockfm969/",
+      "streams": [
+        {
+          "url": "https://az10.yesstreaming.net:8060/radio.mp3",
+          "codec": "mp3",
+          "bitrate": 320,
+          "priority": 1
+        }
+      ],
+      "popularity": 63,
+      "featured": false
+    },
+    {
+      "id": "zeppelin",
+      "name": "Zeppelin",
+      "name_el": null,
+      "aliases": [],
+      "country": "GR",
+      "city": null,
+      "genres": [
+        "international"
+      ],
+      "frequency": null,
+      "logo": "https://resources.live24.gr/resources/images/stations/1e92d193-695c-4866-ac67-fe9057c584bc.png",
+      "homepage": "https://www.ertecho.gr/",
+      "streams": [
+        {
+          "url": "https://radiostreaming.ert.gr/ert-zeppelin",
+          "codec": "mp3",
+          "bitrate": 256,
+          "priority": 1
+        }
+      ],
+      "popularity": 61,
+      "featured": false
+    },
+    {
+      "id": "mega-news-104-6",
+      "name": "Mega News",
+      "name_el": null,
+      "aliases": [],
+      "country": "GR",
+      "city": null,
+      "genres": [
+        "news-talk"
+      ],
+      "frequency": {
+        "value": 104.6,
+        "unit": "MHz"
+      },
+      "logo": "https://cdn-profiles.tunein.com/s360461/images/logod.png?t=639234200530000000",
+      "homepage": "https://www.meganews1046.gr/",
+      "streams": [
+        {
+          "url": "https://nmcdn-ea00263bf2fa4959b1207c5b169d1517.msvdn.net/icecastRelay/S92303783/lih0S0uubyJi/icecast",
+          "codec": "mp3",
+          "bitrate": 192,
+          "priority": 1
+        },
+        {
+          "url": "https://radio.garden/api/ara/content/listen/otrjcnPs/channel.mp3?1789758249626",
+          "codec": "mp3",
+          "bitrate": 192,
+          "priority": 2
+        }
+      ],
+      "popularity": 60,
       "featured": false
     },
     {
@@ -336,31 +306,94 @@
           "priority": 1
         }
       ],
-      "popularity": 36,
+      "popularity": 49,
       "featured": false
     },
     {
-      "id": "ερασπορ",
-      "name": "ΕΡΑσπορ",
-      "name_el": "ΕΡΑσπορ",
+      "id": "easy",
+      "name": "Easy",
+      "name_el": null,
+      "aliases": [
+        "Easy FM",
+        "Easy 97.2"
+      ],
+      "country": "GR",
+      "city": "Athens",
+      "genres": [
+        "international"
+      ],
+      "frequency": {
+        "value": 97.2,
+        "unit": "MHz"
+      },
+      "logo": null,
+      "homepage": "https://www.easy972.gr/",
+      "streams": [
+        {
+          "url": "https://easy972.live24.gr/easy972",
+          "codec": "mp3",
+          "bitrate": 128,
+          "priority": 1
+        },
+        {
+          "url": "https://stream.radiojar.com/cthtwxk5yvduv.mp3",
+          "codec": "mp3",
+          "bitrate": 0,
+          "priority": 2
+        }
+      ],
+      "popularity": 49,
+      "featured": false
+    },
+    {
+      "id": "παραπολιτικα-90-1",
+      "name": "Παραπολιτικά",
+      "name_el": "Παραπολιτικά",
       "aliases": [],
       "country": "GR",
       "city": null,
       "genres": [
-        "sport"
+        "news-talk"
       ],
-      "frequency": null,
-      "logo": "https://www.ertecho.gr/wp-content/uploads/2022/06/cropped-ertecho-favicon-192x192.png",
-      "homepage": "https://www.ertecho.gr/radio/eraspor/",
+      "frequency": {
+        "value": 90.1,
+        "unit": "MHz"
+      },
+      "logo": "https://resources.live24.gr/resources/images/stations/0163c59b-62d4-46e4-93e7-71916c770e91.png",
+      "homepage": "https://www.parapolitikaradio.gr/",
       "streams": [
         {
-          "url": "https://radiostreaming.ert.gr/ert-erasport",
+          "url": "https://netradio.live24.gr/athinaradio",
           "codec": "mp3",
-          "bitrate": 256,
+          "bitrate": 128,
           "priority": 1
         }
       ],
-      "popularity": 35,
+      "popularity": 46,
+      "featured": false
+    },
+    {
+      "id": "πειραικηεκκλησια",
+      "name": "Πειραϊκή Εκκλησία",
+      "name_el": "Πειραϊκή Εκκλησία",
+      "aliases": [],
+      "country": "GR",
+      "city": null,
+      "genres": [
+        "greek-pop"
+      ],
+      "frequency": null,
+      "logo": null,
+      "homepage": "https://www.peradio.com/",
+      "streams": [
+        {
+          "url": "https://impradio.bytemasters.gr/8002/stream",
+          "codec": "mp3",
+          "bitrate": 192,
+          "priority": 1
+        }
+      ],
+      "popularity": 43,
       "featured": false
     },
     {
@@ -384,7 +417,68 @@
           "priority": 1
         }
       ],
-      "popularity": 34,
+      "popularity": 40,
+      "featured": false
+    },
+    {
+      "id": "vanilla-radio-fresh-flavours",
+      "name": "Vanilla Radio - Fresh Flavours",
+      "name_el": null,
+      "aliases": [],
+      "country": "GR",
+      "city": null,
+      "genres": [
+        "international"
+      ],
+      "frequency": null,
+      "logo": "https://www.vanillaradio.com/wp-content/uploads/2016/04/vanilla-logo-300x100.png",
+      "homepage": "https://www.vanillaradio.com/listen-fresh-flavors/",
+      "streams": [
+        {
+          "url": "https://fresh.vanillaradio.com:8028/live",
+          "codec": "mp3",
+          "bitrate": 128,
+          "priority": 1
+        }
+      ],
+      "popularity": 40,
+      "featured": false
+    },
+    {
+      "id": "1st-greek-80s-flac-radio",
+      "name": "1st Greek 80s FLAC Radio",
+      "name_el": null,
+      "aliases": [],
+      "country": "GR",
+      "city": null,
+      "genres": [
+        "retro",
+        "greek-pop"
+      ],
+      "frequency": null,
+      "logo": "https://newageradio.gr/80s_1024x1024.png",
+      "homepage": "https://newageradio.gr/",
+      "streams": [
+        {
+          "url": "https://stream.newageradio.gr/listen/80s/radio.aac",
+          "codec": "aac",
+          "bitrate": 320,
+          "priority": 1
+        },
+        {
+          "url": "https://stream.newageradio.gr/listen/80s/radio.mp3",
+          "codec": "mp3",
+          "bitrate": 128,
+          "priority": 2
+        },
+        {
+          "url": "https://stream.newageradio.gr/listen/80s/radio.flac",
+          "codec": "ogg",
+          "bitrate": 128,
+          "priority": 3
+        }
+      ],
+      "popularity": 40,
       "featured": false
     },
     {
@@ -414,134 +508,31 @@
           "priority": 2
         }
       ],
-      "popularity": 34,
+      "popularity": 38,
       "featured": false
     },
     {
-      "id": "1st-greek-new-age-flac-radio-flac",
-      "name": "1st Greek New Age FLAC Radio (FLAC )",
+      "id": "play-radio",
+      "name": "Play Radio",
       "name_el": null,
       "aliases": [],
       "country": "GR",
       "city": null,
       "genres": [
-        "greek-pop",
         "international"
       ],
       "frequency": null,
-      "logo": "https://newageradio.gr/Greek_New_Age_1200x1200.png",
-      "homepage": "https://newageradio.gr/",
-      "streams": [
-        {
-          "url": "https://stream.newageradio.gr/listen/hq/radio.flac",
-          "codec": "ogg",
-          "bitrate": 128,
-          "priority": 1
-        }
-      ],
-      "popularity": 33,
-      "featured": false
-    },
-    {
-      "id": "πειραικηεκκλησια",
-      "name": "Πειραϊκή Εκκλησία",
-      "name_el": "Πειραϊκή Εκκλησία",
-      "aliases": [],
-      "country": "GR",
-      "city": null,
-      "genres": [
-        "greek-pop"
-      ],
-      "frequency": null,
       "logo": null,
-      "homepage": "https://www.peradio.com/",
+      "homepage": "http://playradio.one/",
       "streams": [
         {
-          "url": "https://impradio.bytemasters.gr/8002/stream",
-          "codec": "mp3",
-          "bitrate": 192,
-          "priority": 1
-        }
-      ],
-      "popularity": 30,
-      "featured": false
-    },
-    {
-      "id": "alpha-98-9",
-      "name": "Alpha",
-      "name_el": null,
-      "aliases": [],
-      "country": "GR",
-      "city": null,
-      "genres": [
-        "news-talk"
-      ],
-      "frequency": {
-        "value": 98.9,
-        "unit": "MHz"
-      },
-      "logo": "https://resources.live24.gr/resources/images/stations/f3e2cf1e-c45b-4f8f-b1f1-fbbb1210d49d.png",
-      "homepage": "https://alpharadio989.gr/",
-      "streams": [
-        {
-          "url": "https://n01.radiojar.com/xcdg6yggzfeuv?rj-ttl=5&rj-tok=AAABnRcNrMsAzlw1G4CV9i2qaw",
+          "url": "https://n12.radiojar.com/0zs50dbr274tv?rj-ttl=5&rj-tok=AAABhP2aZowAREeJDqq73dSjNA",
           "codec": "mp3",
           "bitrate": 0,
           "priority": 1
         }
       ],
-      "popularity": 30,
-      "featured": false
-    },
-    {
-      "id": "kosmos",
-      "name": "Kosmos",
-      "name_el": "Κόσμος",
-      "aliases": [
-        "ERT Kosmos",
-        "Κόσμος 93.6"
-      ],
-      "country": "GR",
-      "city": "Athens",
-      "genres": [
-        "international"
-      ],
-      "frequency": null,
-      "logo": "https://resources.live24.gr/resources/images/stations/ab128af1-cf7f-48bc-9f9d-d0eb41229c06.png",
-      "homepage": "https://www.ertecho.gr/",
-      "streams": [
-        {
-          "url": "https://radiostreaming.ert.gr/ert-kosmos",
-          "codec": "mp3",
-          "bitrate": 256,
-          "priority": 1
-        }
-      ],
-      "popularity": 29,
-      "featured": true
-    },
-    {
-      "id": "vanilla-radio-fresh-flavours",
-      "name": "Vanilla Radio - Fresh Flavours",
-      "name_el": null,
-      "aliases": [],
-      "country": "GR",
-      "city": null,
-      "genres": [
-        "international"
-      ],
-      "frequency": null,
-      "logo": "https://www.vanillaradio.com/wp-content/uploads/2016/04/vanilla-logo-300x100.png",
-      "homepage": "https://www.vanillaradio.com/listen-fresh-flavors/",
-      "streams": [
-        {
-          "url": "https://fresh.vanillaradio.com:8028/live",
-          "codec": "mp3",
-          "bitrate": 128,
-          "priority": 1
-        }
-      ],
-      "popularity": 29,
+      "popularity": 35,
       "featured": false
     },
     {
@@ -568,40 +559,59 @@
           "priority": 1
         }
       ],
-      "popularity": 28,
+      "popularity": 34,
       "featured": false
     },
     {
-      "id": "athens-rock-96-9",
-      "name": "Athens Rock",
+      "id": "1st-greek-new-age-flac-radio-flac",
+      "name": "1st Greek New Age FLAC Radio (FLAC )",
       "name_el": null,
       "aliases": [],
       "country": "GR",
       "city": null,
       "genres": [
+        "greek-pop",
         "international"
       ],
-      "frequency": {
-        "value": 96.9,
-        "unit": "MHz"
-      },
-      "logo": null,
-      "homepage": "https://www.rockfm.gr/",
+      "frequency": null,
+      "logo": "https://newageradio.gr/Greek_New_Age_1200x1200.png",
+      "homepage": "https://newageradio.gr/",
       "streams": [
         {
-          "url": "https://az10.yesstreaming.net/radio/8060/radio.mp3",
-          "codec": "mp3",
-          "bitrate": 320,
+          "url": "https://stream.newageradio.gr/listen/hq/radio.flac",
+          "codec": "ogg",
+          "bitrate": 128,
           "priority": 1
-        },
-        {
-          "url": "https://n03a-eu.rcs.revma.com/sm9b1svehkcwv?rj-ttl=5&rj-tok=AAABnRxstscALCtwiZerZ3718g",
-          "codec": "aac",
-          "bitrate": 0,
-          "priority": 2
         }
       ],
-      "popularity": 28,
+      "popularity": 34,
+      "featured": false
+    },
+    {
+      "id": "alpha-98-9",
+      "name": "Alpha",
+      "name_el": null,
+      "aliases": [],
+      "country": "GR",
+      "city": null,
+      "genres": [
+        "news-talk"
+      ],
+      "frequency": {
+        "value": 98.9,
+        "unit": "MHz"
+      },
+      "logo": "https://resources.live24.gr/resources/images/stations/f3e2cf1e-c45b-4f8f-b1f1-fbbb1210d49d.png",
+      "homepage": "https://alpharadio989.gr/",
+      "streams": [
+        {
+          "url": "https://n01.radiojar.com/xcdg6yggzfeuv?rj-ttl=5&rj-tok=AAABnRcNrMsAzlw1G4CV9i2qaw",
+          "codec": "mp3",
+          "bitrate": 0,
+          "priority": 1
+        }
+      ],
+      "popularity": 33,
       "featured": false
     },
     {
@@ -626,7 +636,7 @@
           "priority": 1
         }
       ],
-      "popularity": 27,
+      "popularity": 31,
       "featured": false
     },
     {
@@ -653,152 +663,45 @@
           "priority": 1
         }
       ],
-      "popularity": 27,
+      "popularity": 31,
       "featured": false
     },
     {
-      "id": "παραπολιτικα-90-1",
-      "name": "Παραπολιτικά",
-      "name_el": "Παραπολιτικά",
-      "aliases": [],
-      "country": "GR",
-      "city": null,
-      "genres": [
-        "news-talk"
-      ],
-      "frequency": {
-        "value": 90.1,
-        "unit": "MHz"
-      },
-      "logo": "https://resources.live24.gr/resources/images/stations/0163c59b-62d4-46e4-93e7-71916c770e91.png",
-      "homepage": "https://www.parapolitikaradio.gr/",
-      "streams": [
-        {
-          "url": "https://netradio.live24.gr/athinaradio",
-          "codec": "mp3",
-          "bitrate": 128,
-          "priority": 1
-        }
-      ],
-      "popularity": 27,
-      "featured": false
-    },
-    {
-      "id": "1st-greek-80s-flac-radio",
-      "name": "1st Greek 80s FLAC Radio",
+      "id": "libero-107-4",
+      "name": "Libero",
       "name_el": null,
       "aliases": [],
       "country": "GR",
       "city": null,
       "genres": [
-        "retro",
-        "greek-pop"
+        "international"
       ],
-      "frequency": null,
-      "logo": "https://newageradio.gr/80s_1024x1024.png",
-      "homepage": "https://newageradio.gr/",
+      "frequency": {
+        "value": 107.4,
+        "unit": "MHz"
+      },
+      "logo": null,
+      "homepage": "https://libero.fm/",
       "streams": [
         {
-          "url": "https://stream.newageradio.gr/listen/80s/radio.aac",
-          "codec": "aac",
-          "bitrate": 320,
+          "url": "https://radio.libero.fm:10750/live?1697856170939",
+          "codec": "mp3",
+          "bitrate": 64,
           "priority": 1
         },
         {
-          "url": "https://stream.newageradio.gr/listen/80s/radio.flac",
-          "codec": "ogg",
-          "bitrate": 128,
+          "url": "https://radio.libero.fm:10750/live",
+          "codec": "mp3",
+          "bitrate": 64,
           "priority": 2
-        },
-        {
-          "url": "https://stream.newageradio.gr/listen/80s/radio.mp3",
-          "codec": "mp3",
-          "bitrate": 128,
-          "priority": 3
         }
       ],
-      "popularity": 27,
+      "popularity": 31,
       "featured": false
     },
     {
-      "id": "focus-103-6",
-      "name": "focus",
-      "name_el": null,
-      "aliases": [],
-      "country": "GR",
-      "city": null,
-      "genres": [
-        "news-talk"
-      ],
-      "frequency": {
-        "value": 103.6,
-        "unit": "MHz"
-      },
-      "logo": "https://focusfm.gr/wp-content/uploads/2023/08/listen-live.png",
-      "homepage": "https://focusfm.gr/",
-      "streams": [
-        {
-          "url": "https://ice.greekstream.net/focusfm",
-          "codec": "mp3",
-          "bitrate": 128,
-          "priority": 1
-        }
-      ],
-      "popularity": 25,
-      "featured": false
-    },
-    {
-      "id": "ert-news",
-      "name": "ERT news",
-      "name_el": null,
-      "aliases": [],
-      "country": "GR",
-      "city": null,
-      "genres": [
-        "news-talk"
-      ],
-      "frequency": null,
-      "logo": "https://resources.live24.gr/resources/images/stations/d2ce0820-9d07-48a2-80d8-4e15c0448d96.png",
-      "homepage": "https://www.ertecho.gr/radio/ertnewsradio/",
-      "streams": [
-        {
-          "url": "https://radiostreaming.ert.gr/ert-proto",
-          "codec": "mp3",
-          "bitrate": 256,
-          "priority": 1
-        }
-      ],
-      "popularity": 25,
-      "featured": false
-    },
-    {
-      "id": "1st-greek-jazz-flac-radio-lossless",
-      "name": "1st Greek Jazz FLAC Radio Lossless",
-      "name_el": null,
-      "aliases": [],
-      "country": "GR",
-      "city": null,
-      "genres": [
-        "retro",
-        "greek-pop"
-      ],
-      "frequency": null,
-      "logo": "https://newageradio.gr/jazz_1024x1024.png",
-      "homepage": "https://newageradio.gr/",
-      "streams": [
-        {
-          "url": "https://stream.newageradio.gr/listen/jazz/radio.flac",
-          "codec": "ogg",
-          "bitrate": 128,
-          "priority": 1
-        }
-      ],
-      "popularity": 24,
-      "featured": false
-    },
-    {
-      "id": "jazz-cafe",
-      "name": "Jazz Cafe",
+      "id": "galaxy-music-the-deep-house",
+      "name": "Galaxy Music The Deep House",
       "name_el": null,
       "aliases": [],
       "country": "GR",
@@ -807,44 +710,17 @@
         "international"
       ],
       "frequency": null,
-      "logo": null,
-      "homepage": "https://zeno.fm/radio/jazzcaferadio/",
+      "logo": "https://www.wix.com/favicon.ico",
+      "homepage": "https://alexiou.wixsite.com/radiogalaxy",
       "streams": [
         {
-          "url": "https://stream-59.zeno.fm/hx6t4t15e8zuv?zs=NBUVDmgqQSWS38xPcU2OmA&acu-uid=727435602967&triton-uid=cookie%3A83ca5b14-582e-4c12-a5ab-255cdb39e2cb",
+          "url": "https://stream-51.zeno.fm/sgehc2mzwd0uv?zs=DutBe-m5Sz6waLQy8l8ejg",
           "codec": "mp3",
-          "bitrate": 128,
+          "bitrate": 192,
           "priority": 1
         }
       ],
-      "popularity": 24,
-      "featured": false
-    },
-    {
-      "id": "αρωμα-88-2",
-      "name": "'Αρωμα",
-      "name_el": "'Αρωμα",
-      "aliases": [],
-      "country": "GR",
-      "city": null,
-      "genres": [
-        "greek-pop"
-      ],
-      "frequency": {
-        "value": 88.2,
-        "unit": "MHz"
-      },
-      "logo": "https://resources.live24.gr/resources/images/stations/50872e8e-613b-4b92-95ca-60f862dfbc27.png",
-      "homepage": "https://aromafm.com/",
-      "streams": [
-        {
-          "url": "https://streams.enjoyfm.gr:48502/aroma.mp3",
-          "codec": "mp3",
-          "bitrate": 128,
-          "priority": 1
-        }
-      ],
-      "popularity": 23,
+      "popularity": 30,
       "featured": false
     },
     {
@@ -880,283 +756,58 @@
           "priority": 3
         }
       ],
-      "popularity": 23,
+      "popularity": 30,
       "featured": false
     },
     {
-      "id": "laikinota",
-      "name": "LaikiNota",
+      "id": "athens-rock-96-9",
+      "name": "Athens Rock",
       "name_el": null,
       "aliases": [],
       "country": "GR",
       "city": null,
-      "genres": [
-        "laiko"
-      ],
-      "frequency": null,
-      "logo": "https://laikinota.gr/LaikiNota.GR-Logo.png",
-      "homepage": "https://laikinota.gr/",
-      "streams": [
-        {
-          "url": "https://laikinota.gr/laikinota",
-          "codec": "aac",
-          "bitrate": 192,
-          "priority": 1
-        }
-      ],
-      "popularity": 22,
-      "featured": false
-    },
-    {
-      "id": "red",
-      "name": "Red",
-      "name_el": null,
-      "aliases": [
-        "Red FM",
-        "Red 96.3"
-      ],
-      "country": "GR",
-      "city": "Athens",
       "genres": [
         "international"
       ],
       "frequency": {
-        "value": 96.3,
-        "unit": "MHz"
-      },
-      "logo": "https://cdn.onlineradiobox.com/img/l/5/15525.v6.png",
-      "homepage": "https://www.redfm.gr/",
-      "streams": [
-        {
-          "url": "https://netradio.live24.gr/red9630",
-          "codec": "aac",
-          "bitrate": 128,
-          "priority": 1
-        }
-      ],
-      "popularity": 22,
-      "featured": false
-    },
-    {
-      "id": "sokfm-104-8",
-      "name": "SokFM",
-      "name_el": null,
-      "aliases": [],
-      "country": "GR",
-      "city": null,
-      "genres": [
-        "greek-pop"
-      ],
-      "frequency": {
-        "value": 104.8,
+        "value": 96.9,
         "unit": "MHz"
       },
       "logo": null,
-      "homepage": "https://lalala.gr/",
+      "homepage": "https://www.rockfm.gr/",
       "streams": [
         {
-          "url": "https://stream.radiojar.com/zeqcyyvu48hvv",
-          "codec": "aac",
-          "bitrate": 0,
-          "priority": 1
-        }
-      ],
-      "popularity": 21,
-      "featured": false
-    },
-    {
-      "id": "galaxy-music-the-deep-house",
-      "name": "Galaxy Music The Deep House",
-      "name_el": null,
-      "aliases": [],
-      "country": "GR",
-      "city": null,
-      "genres": [
-        "international"
-      ],
-      "frequency": null,
-      "logo": "https://www.wix.com/favicon.ico",
-      "homepage": "https://alexiou.wixsite.com/radiogalaxy",
-      "streams": [
-        {
-          "url": "https://stream-51.zeno.fm/sgehc2mzwd0uv?zs=DutBe-m5Sz6waLQy8l8ejg",
-          "codec": "mp3",
-          "bitrate": 192,
-          "priority": 1
-        }
-      ],
-      "popularity": 21,
-      "featured": false
-    },
-    {
-      "id": "skylos-fm",
-      "name": "Skylos FM",
-      "name_el": null,
-      "aliases": [],
-      "country": "GR",
-      "city": null,
-      "genres": [
-        "international"
-      ],
-      "frequency": null,
-      "logo": "https://skylos90fm.gr/wp-content/uploads/2019/12/cropped-mad-designer-768x623.png",
-      "homepage": "https://skylos90fm.gr/",
-      "streams": [
-        {
-          "url": "https://n04.radiojar.com/819r8wupdrruv?1776102680",
-          "codec": "mp3",
-          "bitrate": 0,
-          "priority": 1
-        }
-      ],
-      "popularity": 21,
-      "featured": false
-    },
-    {
-      "id": "ενα-90-5",
-      "name": "ΕΝΑ",
-      "name_el": "ΕΝΑ",
-      "aliases": [],
-      "country": "GR",
-      "city": null,
-      "genres": [
-        "greek-pop"
-      ],
-      "frequency": {
-        "value": 90.5,
-        "unit": "MHz"
-      },
-      "logo": "https://enaradio.gr/wp-content/uploads/2017/07/cropped-big_png-2-192x192.png",
-      "homepage": "https://www.enaradio.gr/",
-      "streams": [
-        {
-          "url": "https://rdst.win:48000/stream?type=.mp3",
-          "codec": "mp3",
-          "bitrate": 128,
-          "priority": 1
-        }
-      ],
-      "popularity": 21,
-      "featured": false
-    },
-    {
-      "id": "fm",
-      "name": "Μάχη FM",
-      "name_el": "Μάχη FM",
-      "aliases": [],
-      "country": "GR",
-      "city": null,
-      "genres": [
-        "greek-pop"
-      ],
-      "frequency": null,
-      "logo": null,
-      "homepage": "https://maxhfm.gr/ekpompes/",
-      "streams": [
-        {
-          "url": "https://maxhfm.streams.gr/ic/maxhfm/stream",
+          "url": "https://az10.yesstreaming.net/radio/8060/radio.mp3",
           "codec": "mp3",
           "bitrate": 320,
           "priority": 1
         }
       ],
-      "popularity": 20,
+      "popularity": 29,
       "featured": false
     },
     {
-      "id": "fly-104",
-      "name": "FLY 104",
-      "name_el": null,
+      "id": "ερασπορ",
+      "name": "ΕΡΑσπορ",
+      "name_el": "ΕΡΑσπορ",
       "aliases": [],
       "country": "GR",
       "city": null,
       "genres": [
-        "international"
+        "sport"
       ],
       "frequency": null,
-      "logo": "https://fly104.gr/images/folder/logos/mobile-logos/logomobile.png",
-      "homepage": "https://fly104.gr/el/",
+      "logo": "https://www.ertecho.gr/wp-content/uploads/2022/06/cropped-ertecho-favicon-192x192.png",
+      "homepage": "https://www.ertecho.gr/radio/eraspor/",
       "streams": [
         {
-          "url": "https://imagine2.radioca.st/;",
+          "url": "https://radiostreaming.ert.gr/ert-erasport",
           "codec": "mp3",
-          "bitrate": 128,
+          "bitrate": 256,
           "priority": 1
         }
       ],
-      "popularity": 20,
-      "featured": false
-    },
-    {
-      "id": "kids-radio",
-      "name": "Kids Radio",
-      "name_el": null,
-      "aliases": [],
-      "country": "GR",
-      "city": null,
-      "genres": [
-        "international"
-      ],
-      "frequency": null,
-      "logo": "https://sao.fm/wp-content/uploads/20240824164954119.jpg",
-      "homepage": "https://www.kidsradio.com/",
-      "streams": [
-        {
-          "url": "https://n03.rcs.revma.com/n7d6z9ez1duvv",
-          "codec": "aac",
-          "bitrate": 0,
-          "priority": 1
-        }
-      ],
-      "popularity": 20,
-      "featured": false
-    },
-    {
-      "id": "pueblo-vista-radio",
-      "name": "Pueblo Vista Radio",
-      "name_el": null,
-      "aliases": [],
-      "country": "GR",
-      "city": null,
-      "genres": [
-        "international"
-      ],
-      "frequency": null,
-      "logo": "https://pueblo-vista.com/wp-content/plugins/pueblo-vista-radio/assets/app-icon-512.png",
-      "homepage": "https://pueblo-vista.com/radio/",
-      "streams": [
-        {
-          "url": "https://pueblovista.net/listen/pueblo_vista_fm/standard.mp3",
-          "codec": "mp3",
-          "bitrate": 128,
-          "priority": 1
-        }
-      ],
-      "popularity": 20,
-      "featured": false
-    },
-    {
-      "id": "hit-ellinikos",
-      "name": "Hit Ellinikos",
-      "name_el": null,
-      "aliases": [],
-      "country": "GR",
-      "city": null,
-      "genres": [
-        "greek-pop"
-      ],
-      "frequency": null,
-      "logo": null,
-      "homepage": "http://hitradio.website/",
-      "streams": [
-        {
-          "url": "https://solid9.streamupsolutions.com/proxy/zvbgdllc?mp=/stream",
-          "codec": "mp3",
-          "bitrate": 128,
-          "priority": 1
-        }
-      ],
-      "popularity": 20,
+      "popularity": 29,
       "featured": false
     },
     {
@@ -1187,12 +838,60 @@
           "priority": 2
         }
       ],
-      "popularity": 20,
+      "popularity": 29,
       "featured": false
     },
     {
-      "id": "zoo-90-8",
-      "name": "Zoo",
+      "id": "fm",
+      "name": "Μάχη FM",
+      "name_el": "Μάχη FM",
+      "aliases": [],
+      "country": "GR",
+      "city": null,
+      "genres": [
+        "greek-pop"
+      ],
+      "frequency": null,
+      "logo": null,
+      "homepage": "https://maxhfm.gr/ekpompes/",
+      "streams": [
+        {
+          "url": "https://maxhfm.streams.gr/ic/maxhfm/stream",
+          "codec": "mp3",
+          "bitrate": 320,
+          "priority": 1
+        }
+      ],
+      "popularity": 28,
+      "featured": false
+    },
+    {
+      "id": "ert-news",
+      "name": "ERT news",
+      "name_el": null,
+      "aliases": [],
+      "country": "GR",
+      "city": null,
+      "genres": [
+        "news-talk"
+      ],
+      "frequency": null,
+      "logo": "https://resources.live24.gr/resources/images/stations/d2ce0820-9d07-48a2-80d8-4e15c0448d96.png",
+      "homepage": "https://www.ertecho.gr/radio/ertnewsradio/",
+      "streams": [
+        {
+          "url": "https://radiostreaming.ert.gr/ert-proto",
+          "codec": "mp3",
+          "bitrate": 256,
+          "priority": 1
+        }
+      ],
+      "popularity": 26,
+      "featured": false
+    },
+    {
+      "id": "alepou-radio",
+      "name": "Alepou Radio",
       "name_el": null,
       "aliases": [],
       "country": "GR",
@@ -1200,32 +899,176 @@
       "genres": [
         "international"
       ],
-      "frequency": {
-        "value": 90.8,
-        "unit": "MHz"
-      },
-      "logo": null,
-      "homepage": "http://zooradio.gr/",
+      "frequency": null,
+      "logo": "https://radio.alepou-radio.com/_alepou/assets/station.png",
+      "homepage": "https://alepou-radio.com/",
       "streams": [
         {
-          "url": "https://netradio.live24.gr/zoo908thess",
+          "url": "https://radio.alepou-radio.com/_alepou/source/1093023bc32030c78fdcc9b4797e9c5b/radio.mp3",
           "codec": "mp3",
-          "bitrate": 192,
+          "bitrate": 0,
           "priority": 1
         },
         {
-          "url": "https://metromedia.live24.gr/zoo908thess",
+          "url": "https://radio.alepou-radio.com/_alepou/source/5fdacbe828d369f58925f5474e3ec5e7/radio.mp3",
           "codec": "mp3",
-          "bitrate": 192,
+          "bitrate": 0,
           "priority": 2
+        },
+        {
+          "url": "https://stream.radiojar.com/h693vkmhe5uvv",
+          "codec": "mp3",
+          "bitrate": 0,
+          "priority": 3
         }
       ],
-      "popularity": 20,
+      "popularity": 26,
       "featured": false
     },
     {
-      "id": "play-radio",
-      "name": "Play Radio",
+      "id": "diesi",
+      "name": "Diesi",
+      "name_el": "Δίεση",
+      "aliases": [
+        "Diesi FM",
+        "Δίεση FM"
+      ],
+      "country": "GR",
+      "city": "Athens",
+      "genres": [
+        "greek-pop"
+      ],
+      "frequency": {
+        "value": 101.3,
+        "unit": "MHz"
+      },
+      "logo": "https://diesi.gr/wp-content/uploads/2024/03/favicon-2.png",
+      "homepage": "https://diesi.gr/",
+      "streams": [
+        {
+          "url": "https://n05a-eu.rcs.revma.com/gkfwrhqxbfhvv",
+          "codec": "aac",
+          "bitrate": 0,
+          "priority": 1
+        }
+      ],
+      "popularity": 25,
+      "featured": false
+    },
+    {
+      "id": "easy-90s",
+      "name": "Easy 90s",
+      "name_el": null,
+      "aliases": [],
+      "country": "GR",
+      "city": null,
+      "genres": [
+        "retro"
+      ],
+      "frequency": null,
+      "logo": "https://api.soundis.gr/resized/streams/2024/01/09/2easy-90s_1ca0c12cacd5415f091e65ddce1df63a.jpg?w=120&h=120&c=1",
+      "homepage": "https://www.soundis.gr/",
+      "streams": [
+        {
+          "url": "https://n02a-eu.rcs.revma.com/qhx9z05r4a0uv?rj-ttl=5&rj-tok=AAABnSFRnI0Af8LBaTRQQYvwhw",
+          "codec": "mp3",
+          "bitrate": 0,
+          "priority": 1
+        },
+        {
+          "url": "https://n32a-eu.rcs.revma.com/wvt5ty5r4a0uv?rj-ttl=5&rj-tok=AAABnRyLl80AVJHYnMSEDODixA",
+          "codec": "mp3",
+          "bitrate": 0,
+          "priority": 2
+        }
+      ],
+      "popularity": 25,
+      "featured": false
+    },
+    {
+      "id": "en-lefko",
+      "name": "En Lefko",
+      "name_el": "Εν Λευκώ",
+      "aliases": [
+        "En Lefko 87.7",
+        "Εν Λευκώ"
+      ],
+      "country": "GR",
+      "city": "Athens",
+      "genres": [
+        "international"
+      ],
+      "frequency": {
+        "value": 87.7,
+        "unit": "MHz"
+      },
+      "logo": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse3.mm.bing.net%2Fth%2Fid%2FOIP.bStSmhUef-wuXI2zp9RWDgHaHa%3Fpid%3DApi&f=1&ipt=7ce71bf9cd41ac63772b1b9811f67dd0961766461665eff192ee3a41656fdd39&ipo=images",
+      "homepage": "https://www.enlefko.fm/",
+      "streams": [
+        {
+          "url": "https://stream.radiojar.com/enlefko877",
+          "codec": "aac",
+          "bitrate": 0,
+          "priority": 1
+        }
+      ],
+      "popularity": 24,
+      "featured": true
+    },
+    {
+      "id": "laikinota",
+      "name": "LaikiNota",
+      "name_el": null,
+      "aliases": [],
+      "country": "GR",
+      "city": null,
+      "genres": [
+        "laiko"
+      ],
+      "frequency": null,
+      "logo": "https://laikinota.gr/LaikiNota.GR-Logo.png",
+      "homepage": "https://laikinota.gr/",
+      "streams": [
+        {
+          "url": "https://laikinota.gr/laikinota",
+          "codec": "aac",
+          "bitrate": 192,
+          "priority": 1
+        }
+      ],
+      "popularity": 24,
+      "featured": false
+    },
+    {
+      "id": "focus-103-6",
+      "name": "focus",
+      "name_el": null,
+      "aliases": [],
+      "country": "GR",
+      "city": null,
+      "genres": [
+        "news-talk"
+      ],
+      "frequency": {
+        "value": 103.6,
+        "unit": "MHz"
+      },
+      "logo": "https://focusfm.gr/wp-content/uploads/2023/08/listen-live.png",
+      "homepage": "https://focusfm.gr/",
+      "streams": [
+        {
+          "url": "https://ice.greekstream.net/focusfm",
+          "codec": "mp3",
+          "bitrate": 128,
+          "priority": 1
+        }
+      ],
+      "popularity": 23,
+      "featured": false
+    },
+    {
+      "id": "jazz-cafe",
+      "name": "Jazz Cafe",
       "name_el": null,
       "aliases": [],
       "country": "GR",
@@ -1235,12 +1078,212 @@
       ],
       "frequency": null,
       "logo": null,
-      "homepage": "http://playradio.one/",
+      "homepage": "https://zeno.fm/radio/jazzcaferadio/",
       "streams": [
         {
-          "url": "https://n12.radiojar.com/0zs50dbr274tv?rj-ttl=5&rj-tok=AAABhP2aZowAREeJDqq73dSjNA",
+          "url": "https://stream-59.zeno.fm/hx6t4t15e8zuv?zs=NBUVDmgqQSWS38xPcU2OmA&acu-uid=727435602967&triton-uid=cookie%3A83ca5b14-582e-4c12-a5ab-255cdb39e2cb",
+          "codec": "mp3",
+          "bitrate": 128,
+          "priority": 1
+        }
+      ],
+      "popularity": 23,
+      "featured": false
+    },
+    {
+      "id": "μελωδια-99-2",
+      "name": "Μελωδία",
+      "name_el": "Μελωδία",
+      "aliases": [],
+      "country": "GR",
+      "city": null,
+      "genres": [
+        "greek-pop"
+      ],
+      "frequency": {
+        "value": 99.2,
+        "unit": "MHz"
+      },
+      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1j_VdhSxJ_GU2tJjhbl82fWF_tkAUJbx-QQ&s",
+      "homepage": "https://www.melodia.gr/",
+      "streams": [
+        {
+          "url": "https://stream.rcs.revma.com/8tdwa6ez1duvv",
+          "codec": "aac",
+          "bitrate": 0,
+          "priority": 1
+        }
+      ],
+      "popularity": 23,
+      "featured": false
+    },
+    {
+      "id": "ert-kosmos-jazz",
+      "name": "ERT-kosmos-jazz",
+      "name_el": null,
+      "aliases": [],
+      "country": "GR",
+      "city": null,
+      "genres": [
+        "international"
+      ],
+      "frequency": null,
+      "logo": null,
+      "homepage": "https://www.ertecho.gr/radio/kosmos-jazz/",
+      "streams": [
+        {
+          "url": "https://radiostreaming.ert.gr/ert-webjazz",
+          "codec": "mp3",
+          "bitrate": 256,
+          "priority": 1
+        }
+      ],
+      "popularity": 23,
+      "featured": false
+    },
+    {
+      "id": "kosmos",
+      "name": "Kosmos",
+      "name_el": "Κόσμος",
+      "aliases": [
+        "ERT Kosmos",
+        "Κόσμος 93.6"
+      ],
+      "country": "GR",
+      "city": "Athens",
+      "genres": [
+        "international"
+      ],
+      "frequency": null,
+      "logo": "https://resources.live24.gr/resources/images/stations/ab128af1-cf7f-48bc-9f9d-d0eb41229c06.png",
+      "homepage": "https://www.ertecho.gr/",
+      "streams": [
+        {
+          "url": "https://radiostreaming.ert.gr/ert-kosmos",
+          "codec": "mp3",
+          "bitrate": 256,
+          "priority": 1
+        }
+      ],
+      "popularity": 22,
+      "featured": true
+    },
+    {
+      "id": "skylos-fm",
+      "name": "Skylos FM",
+      "name_el": null,
+      "aliases": [],
+      "country": "GR",
+      "city": null,
+      "genres": [
+        "international"
+      ],
+      "frequency": null,
+      "logo": "https://skylos90fm.gr/wp-content/uploads/2019/12/cropped-mad-designer-768x623.png",
+      "homepage": "https://skylos90fm.gr/",
+      "streams": [
+        {
+          "url": "https://n04.radiojar.com/819r8wupdrruv?1776102680",
           "codec": "mp3",
           "bitrate": 0,
+          "priority": 1
+        }
+      ],
+      "popularity": 22,
+      "featured": false
+    },
+    {
+      "id": "zucca-radio",
+      "name": "Zucca Radio",
+      "name_el": null,
+      "aliases": [],
+      "country": "GR",
+      "city": null,
+      "genres": [
+        "international"
+      ],
+      "frequency": null,
+      "logo": "https://zuccaradio.com/wp-content/uploads/2019/11/ZUCCA_RADIO_LOGO-02a.jpg",
+      "homepage": "https://zuccaradio.com/",
+      "streams": [
+        {
+          "url": "https://stream.zuccaradio.com/stream",
+          "codec": "mp3",
+          "bitrate": 128,
+          "priority": 1
+        }
+      ],
+      "popularity": 22,
+      "featured": false
+    },
+    {
+      "id": "1st-greek-jazz-flac-radio-lossless",
+      "name": "1st Greek Jazz FLAC Radio Lossless",
+      "name_el": null,
+      "aliases": [],
+      "country": "GR",
+      "city": null,
+      "genres": [
+        "retro",
+        "greek-pop"
+      ],
+      "frequency": null,
+      "logo": "https://newageradio.gr/jazz_1024x1024.png",
+      "homepage": "https://newageradio.gr/",
+      "streams": [
+        {
+          "url": "https://stream.newageradio.gr/listen/jazz/radio.flac",
+          "codec": "ogg",
+          "bitrate": 128,
+          "priority": 1
+        }
+      ],
+      "popularity": 21,
+      "featured": false
+    },
+    {
+      "id": "chill-fm-gr",
+      "name": "Chill FM GR",
+      "name_el": null,
+      "aliases": [],
+      "country": "GR",
+      "city": null,
+      "genres": [
+        "international"
+      ],
+      "frequency": null,
+      "logo": "https://zeno.fm/_next/image/?url=https%3A%2F%2Fimages.zeno.fm%2FNIaZb6Abd5aX8bVFB-F7PouqC6x_e2tPDxStauSRC_M%2Frs%3Afit%3A240%3A240%2Fg%3Ace%3A0%3A0%2FaHR0cHM6Ly9zdHJlYW0tdG9vbHMuemVub21lZGlhLmNvbS9jb250ZW50L3N0YXRpb25zL2FneHpmbnBsYm04dGMzUmhkSE55TWdzU0NrRjFkR2hEYkdsbGJuUVlnSURnZ2FQcW9nc01DeElPVTNSaGRHbHZibEJ5YjJacGJHVVlnSURRMXR5U3BBb01vZ0VFZW1WdWJ3L2ltYWdlLz9yZXNpemU9MjQweDI0MCZ1cGRhdGVkPTE2NjE1ODEzNDUwMDA.webp&w=1920&q=75",
+      "homepage": "https://zeno.fm/radio/chill-fm/",
+      "streams": [
+        {
+          "url": "https://stream-61.zeno.fm/p2rk6a1pfg0uv?zs=vzCFMjdPQzq1cC0zehM5Aw&acu-uid=727435602967&triton-uid=cookie%3A83ca5b14-582e-4c12-a5ab-255cdb39e2cb",
+          "codec": "mp3",
+          "bitrate": 192,
+          "priority": 1
+        }
+      ],
+      "popularity": 21,
+      "featured": false
+    },
+    {
+      "id": "90s-heaven",
+      "name": "90s Heaven",
+      "name_el": null,
+      "aliases": [],
+      "country": "GR",
+      "city": null,
+      "genres": [
+        "retro",
+        "greek-pop"
+      ],
+      "frequency": null,
+      "logo": null,
+      "homepage": "https://www.facebook.com/90s-Heaven-RadioTV-2022853267998216/",
+      "streams": [
+        {
+          "url": "https://sp3.streams.ovh/8070/stream",
+          "codec": "mp3",
+          "bitrate": 128,
           "priority": 1
         }
       ],
@@ -1248,35 +1291,38 @@
       "featured": false
     },
     {
-      "id": "athens-dee-jay-95-2",
-      "name": "Athens Dee Jay",
+      "id": "red",
+      "name": "Red",
       "name_el": null,
-      "aliases": [],
+      "aliases": [
+        "Red FM",
+        "Red 96.3"
+      ],
       "country": "GR",
-      "city": null,
+      "city": "Athens",
       "genres": [
         "international"
       ],
       "frequency": {
-        "value": 95.2,
+        "value": 96.3,
         "unit": "MHz"
       },
-      "logo": null,
-      "homepage": "https://www.athensdeejay.gr/",
+      "logo": "https://cdn.onlineradiobox.com/img/l/5/15525.v6.png",
+      "homepage": "https://www.redfm.gr/",
       "streams": [
         {
-          "url": "https://netradio.live24.gr/athensdeejay",
-          "codec": "mp3",
-          "bitrate": 192,
+          "url": "https://netradio.live24.gr/red9630",
+          "codec": "aac",
+          "bitrate": 128,
           "priority": 1
         }
       ],
-      "popularity": 19,
+      "popularity": 20,
       "featured": false
     },
     {
-      "id": "hit-88-9",
-      "name": "HiT",
+      "id": "athens-radio-trance",
+      "name": "Athens Radio Trance",
       "name_el": null,
       "aliases": [],
       "country": "GR",
@@ -1284,15 +1330,36 @@
       "genres": [
         "international"
       ],
-      "frequency": {
-        "value": 88.9,
-        "unit": "MHz"
-      },
-      "logo": "https://resources.live24.gr/resources/images/stations/0ee12f2d-3bbc-4d01-befc-b8edc3c229b6.jpg",
-      "homepage": "https://www.hit889.gr/",
+      "frequency": null,
+      "logo": null,
+      "homepage": "http://www.tranceathena.com/",
       "streams": [
         {
-          "url": "https://n10a-eu.rcs.revma.com/e4661aft4c3vv?rj-ttl=5&rj-tok=AAABnRbVaDAA1aczyKJ3F05MOw",
+          "url": "https://cast.streams.ovh:8008/;",
+          "codec": "mp3",
+          "bitrate": 320,
+          "priority": 1
+        }
+      ],
+      "popularity": 20,
+      "featured": false
+    },
+    {
+      "id": "kids-radio",
+      "name": "Kids Radio",
+      "name_el": null,
+      "aliases": [],
+      "country": "GR",
+      "city": null,
+      "genres": [
+        "international"
+      ],
+      "frequency": null,
+      "logo": "https://sao.fm/wp-content/uploads/20240824164954119.jpg",
+      "homepage": "https://www.kidsradio.com/",
+      "streams": [
+        {
+          "url": "https://n03.rcs.revma.com/n7d6z9ez1duvv",
           "codec": "aac",
           "bitrate": 0,
           "priority": 1
@@ -1325,33 +1392,108 @@
           "priority": 1
         }
       ],
+      "popularity": 19,
+      "featured": false
+    },
+    {
+      "id": "pueblo-vista-radio",
+      "name": "Pueblo Vista Radio",
+      "name_el": null,
+      "aliases": [],
+      "country": "GR",
+      "city": null,
+      "genres": [
+        "international"
+      ],
+      "frequency": null,
+      "logo": "https://pueblo-vista.com/wp-content/plugins/pueblo-vista-radio/assets/app-icon-512.png",
+      "homepage": "https://pueblo-vista.com/radio/",
+      "streams": [
+        {
+          "url": "https://pueblovista.net/listen/pueblo_vista_fm/standard.mp3",
+          "codec": "mp3",
+          "bitrate": 128,
+          "priority": 1
+        }
+      ],
+      "popularity": 19,
+      "featured": false
+    },
+    {
+      "id": "zoo-90-8",
+      "name": "Zoo",
+      "name_el": null,
+      "aliases": [],
+      "country": "GR",
+      "city": null,
+      "genres": [
+        "international"
+      ],
+      "frequency": {
+        "value": 90.8,
+        "unit": "MHz"
+      },
+      "logo": null,
+      "homepage": "http://zooradio.gr/",
+      "streams": [
+        {
+          "url": "https://netradio.live24.gr/zoo908thess",
+          "codec": "mp3",
+          "bitrate": 192,
+          "priority": 1
+        },
+        {
+          "url": "https://metromedia.live24.gr/zoo908thess",
+          "codec": "mp3",
+          "bitrate": 192,
+          "priority": 2
+        }
+      ],
+      "popularity": 19,
+      "featured": false
+    },
+    {
+      "id": "fly-104",
+      "name": "FLY 104",
+      "name_el": null,
+      "aliases": [],
+      "country": "GR",
+      "city": null,
+      "genres": [
+        "international"
+      ],
+      "frequency": null,
+      "logo": "https://fly104.gr/images/folder/logos/mobile-logos/logomobile.png",
+      "homepage": "https://fly104.gr/el/",
+      "streams": [
+        {
+          "url": "https://imagine2.radioca.st/;",
+          "codec": "mp3",
+          "bitrate": 128,
+          "priority": 1
+        }
+      ],
       "popularity": 18,
       "featured": false
     },
     {
-      "id": "diesi",
-      "name": "Diesi",
-      "name_el": "Δίεση",
-      "aliases": [
-        "Diesi FM",
-        "Δίεση FM"
-      ],
+      "id": "radio-art-jazz-piano",
+      "name": "Radio Art - Jazz Piano",
+      "name_el": null,
+      "aliases": [],
       "country": "GR",
-      "city": "Athens",
+      "city": null,
       "genres": [
-        "greek-pop"
+        "international"
       ],
-      "frequency": {
-        "value": 101.3,
-        "unit": "MHz"
-      },
-      "logo": "https://diesi.gr/wp-content/uploads/2024/03/favicon-2.png",
-      "homepage": "https://diesi.gr/",
+      "frequency": null,
+      "logo": "https://www.radioart.com/favicon.ico",
+      "homepage": "https://www.radioart.com/",
       "streams": [
         {
-          "url": "https://n05a-eu.rcs.revma.com/gkfwrhqxbfhvv",
-          "codec": "aac",
-          "bitrate": 0,
+          "url": "https://live.radioart.com/fJazz_piano.mp3",
+          "codec": "mp3",
+          "bitrate": 96,
           "priority": 1
         }
       ],
@@ -1386,21 +1528,48 @@
       "featured": false
     },
     {
-      "id": "ert-kosmos-jazz",
-      "name": "ERT-kosmos-jazz",
+      "id": "ενα-90-5",
+      "name": "ΕΝΑ",
+      "name_el": "ΕΝΑ",
+      "aliases": [],
+      "country": "GR",
+      "city": null,
+      "genres": [
+        "greek-pop"
+      ],
+      "frequency": {
+        "value": 90.5,
+        "unit": "MHz"
+      },
+      "logo": "https://enaradio.gr/wp-content/uploads/2017/07/cropped-big_png-2-192x192.png",
+      "homepage": "https://www.enaradio.gr/",
+      "streams": [
+        {
+          "url": "https://rdst.win:48000/stream?type=.mp3",
+          "codec": "mp3",
+          "bitrate": 128,
+          "priority": 1
+        }
+      ],
+      "popularity": 18,
+      "featured": false
+    },
+    {
+      "id": "ert-radio-80s",
+      "name": "ERT Radio 80s",
       "name_el": null,
       "aliases": [],
       "country": "GR",
       "city": null,
       "genres": [
-        "international"
+        "retro"
       ],
       "frequency": null,
       "logo": null,
-      "homepage": "https://www.ertecho.gr/radio/kosmos-jazz/",
+      "homepage": "https://www.ertecho.gr/radio/radio80s/",
       "streams": [
         {
-          "url": "https://radiostreaming.ert.gr/ert-webjazz",
+          "url": "https://radiostreaming.ert.gr/radio-80s",
           "codec": "mp3",
           "bitrate": 256,
           "priority": 1
@@ -1410,327 +1579,89 @@
       "featured": false
     },
     {
-      "id": "rainbow-89",
-      "name": "Rainbow 89 Μπλε",
-      "name_el": "Rainbow 89 Μπλε",
+      "id": "my-radio-104-6",
+      "name": "My Radio",
+      "name_el": null,
       "aliases": [],
       "country": "GR",
       "city": null,
       "genres": [
-        "greek-pop"
+        "international"
       ],
-      "frequency": null,
-      "logo": "https://resources.live24.gr/resources/images/stations/6a29d644-eaca-4282-89b1-468d4504cf65.png",
-      "homepage": "https://89rainbow.gr/",
+      "frequency": {
+        "value": 104.6,
+        "unit": "MHz"
+      },
+      "logo": "https://www.myradio1046.fm/wp-content/themes/whsk_myradio/common/icons/android-icon-192x192.png",
+      "homepage": "https://www.myradio1046.fm/",
       "streams": [
         {
-          "url": "https://n06.radiojar.com/akf7zea5kzuvv?rj-ttl=5&rj-tok=AAABjW_i2S8Az6X2ujnqoLooNA",
+          "url": "https://streaming.myradio1046.fm/myradio1046",
           "codec": "mp3",
-          "bitrate": 0,
+          "bitrate": 192,
           "priority": 1
-        },
-        {
-          "url": "https://stream.radiojar.com/akf7zea5kzuvv",
-          "codec": "mp3",
-          "bitrate": 0,
-          "priority": 2
         }
       ],
       "popularity": 18,
       "featured": false
     },
     {
-      "id": "en-lefko",
-      "name": "En Lefko",
-      "name_el": "Εν Λευκώ",
-      "aliases": [
-        "En Lefko 87.7",
-        "Εν Λευκώ"
-      ],
+      "id": "athens-dee-jay-95-2",
+      "name": "Athens Dee Jay",
+      "name_el": null,
+      "aliases": [],
       "country": "GR",
-      "city": "Athens",
+      "city": null,
       "genres": [
         "international"
       ],
       "frequency": {
-        "value": 87.7,
-        "unit": "MHz"
-      },
-      "logo": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse3.mm.bing.net%2Fth%2Fid%2FOIP.bStSmhUef-wuXI2zp9RWDgHaHa%3Fpid%3DApi&f=1&ipt=7ce71bf9cd41ac63772b1b9811f67dd0961766461665eff192ee3a41656fdd39&ipo=images",
-      "homepage": "https://www.enlefko.fm/",
-      "streams": [
-        {
-          "url": "https://stream.radiojar.com/enlefko877",
-          "codec": "aac",
-          "bitrate": 0,
-          "priority": 1
-        }
-      ],
-      "popularity": 17,
-      "featured": true
-    },
-    {
-      "id": "90s-heaven",
-      "name": "90s Heaven",
-      "name_el": null,
-      "aliases": [],
-      "country": "GR",
-      "city": null,
-      "genres": [
-        "retro",
-        "greek-pop"
-      ],
-      "frequency": null,
-      "logo": null,
-      "homepage": "https://www.facebook.com/90s-Heaven-RadioTV-2022853267998216/",
-      "streams": [
-        {
-          "url": "https://sp3.streams.ovh/8070/stream",
-          "codec": "mp3",
-          "bitrate": 128,
-          "priority": 1
-        }
-      ],
-      "popularity": 17,
-      "featured": false
-    },
-    {
-      "id": "seven-news-94-4",
-      "name": "Seven News",
-      "name_el": null,
-      "aliases": [],
-      "country": "GR",
-      "city": null,
-      "genres": [
-        "news-talk"
-      ],
-      "frequency": {
-        "value": 94.4,
+        "value": 95.2,
         "unit": "MHz"
       },
       "logo": null,
-      "homepage": "http://evdomimera.gr/",
+      "homepage": "https://www.athensdeejay.gr/",
       "streams": [
         {
-          "url": "https://i5.streams.ovh:14030/live",
-          "codec": "mp3",
-          "bitrate": 128,
-          "priority": 1
-        }
-      ],
-      "popularity": 17,
-      "featured": false
-    },
-    {
-      "id": "zucca-radio",
-      "name": "Zucca Radio",
-      "name_el": null,
-      "aliases": [],
-      "country": "GR",
-      "city": null,
-      "genres": [
-        "international"
-      ],
-      "frequency": null,
-      "logo": "https://zuccaradio.com/wp-content/uploads/2019/11/ZUCCA_RADIO_LOGO-02a.jpg",
-      "homepage": "https://zuccaradio.com/",
-      "streams": [
-        {
-          "url": "https://stream.zuccaradio.com/stream",
-          "codec": "mp3",
-          "bitrate": 128,
-          "priority": 1
-        }
-      ],
-      "popularity": 17,
-      "featured": false
-    },
-    {
-      "id": "rock-105-5",
-      "name": "Rock",
-      "name_el": null,
-      "aliases": [],
-      "country": "GR",
-      "city": null,
-      "genres": [
-        "international"
-      ],
-      "frequency": {
-        "value": 105.5,
-        "unit": "MHz"
-      },
-      "logo": "https://resources.live24.gr/resources/images/stations/200d45ee-9c83-47b1-ac59-3aeeafbb7e41.jpg",
-      "homepage": "https://1055rock.gr/",
-      "streams": [
-        {
-          "url": "https://radio.1055rock.gr:31056/live",
-          "codec": "mp3",
-          "bitrate": 128,
-          "priority": 1
-        }
-      ],
-      "popularity": 16,
-      "featured": false
-    },
-    {
-      "id": "easy-90s",
-      "name": "Easy 90s",
-      "name_el": null,
-      "aliases": [],
-      "country": "GR",
-      "city": null,
-      "genres": [
-        "retro"
-      ],
-      "frequency": null,
-      "logo": "https://api.soundis.gr/resized/streams/2024/01/09/2easy-90s_1ca0c12cacd5415f091e65ddce1df63a.jpg?w=120&h=120&c=1",
-      "homepage": "https://www.soundis.gr/",
-      "streams": [
-        {
-          "url": "https://n02a-eu.rcs.revma.com/qhx9z05r4a0uv?rj-ttl=5&rj-tok=AAABnSFRnI0Af8LBaTRQQYvwhw",
-          "codec": "mp3",
-          "bitrate": 0,
-          "priority": 1
-        },
-        {
-          "url": "https://n32a-eu.rcs.revma.com/wvt5ty5r4a0uv?rj-ttl=5&rj-tok=AAABnRyLl80AVJHYnMSEDODixA",
-          "codec": "mp3",
-          "bitrate": 0,
-          "priority": 2
-        }
-      ],
-      "popularity": 16,
-      "featured": false
-    },
-    {
-      "id": "psyndora-chillout",
-      "name": "Psyndora Chillout",
-      "name_el": null,
-      "aliases": [],
-      "country": "GR",
-      "city": null,
-      "genres": [
-        "international"
-      ],
-      "frequency": null,
-      "logo": "https://www.psyndora.com/images/favicon-192x192.png",
-      "homepage": "https://www.psyndora.com/mobile_chill.html",
-      "streams": [
-        {
-          "url": "https://cast.magicstreams.gr/sc/psychill/stream",
-          "codec": "mp3",
-          "bitrate": 128,
-          "priority": 1
-        }
-      ],
-      "popularity": 15,
-      "featured": false
-    },
-    {
-      "id": "μελωδια-99-2",
-      "name": "Μελωδία",
-      "name_el": "Μελωδία",
-      "aliases": [],
-      "country": "GR",
-      "city": null,
-      "genres": [
-        "greek-pop"
-      ],
-      "frequency": {
-        "value": 99.2,
-        "unit": "MHz"
-      },
-      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1j_VdhSxJ_GU2tJjhbl82fWF_tkAUJbx-QQ&s",
-      "homepage": "https://www.melodia.gr/",
-      "streams": [
-        {
-          "url": "https://stream.rcs.revma.com/8tdwa6ez1duvv",
-          "codec": "aac",
-          "bitrate": 0,
-          "priority": 1
-        }
-      ],
-      "popularity": 15,
-      "featured": false
-    },
-    {
-      "id": "athens-radio-trance",
-      "name": "Athens Radio Trance",
-      "name_el": null,
-      "aliases": [],
-      "country": "GR",
-      "city": null,
-      "genres": [
-        "international"
-      ],
-      "frequency": null,
-      "logo": null,
-      "homepage": "http://www.tranceathena.com/",
-      "streams": [
-        {
-          "url": "https://cast.streams.ovh:8008/;",
-          "codec": "mp3",
-          "bitrate": 320,
-          "priority": 1
-        }
-      ],
-      "popularity": 15,
-      "featured": false
-    },
-    {
-      "id": "ηπειροσ-94-5",
-      "name": "Ήπειρος",
-      "name_el": "Ήπειρος",
-      "aliases": [],
-      "country": "GR",
-      "city": null,
-      "genres": [
-        "greek-pop"
-      ],
-      "frequency": {
-        "value": 94.5,
-        "unit": "MHz"
-      },
-      "logo": null,
-      "homepage": "https://www.facebook.com/radioepirus945/",
-      "streams": [
-        {
-          "url": "https://rdst.win:59450/stream",
-          "codec": "mp3",
-          "bitrate": 320,
-          "priority": 1
-        }
-      ],
-      "popularity": 14,
-      "featured": false
-    },
-    {
-      "id": "chill-fm-gr",
-      "name": "Chill FM GR",
-      "name_el": null,
-      "aliases": [],
-      "country": "GR",
-      "city": null,
-      "genres": [
-        "international"
-      ],
-      "frequency": null,
-      "logo": "https://zeno.fm/_next/image/?url=https%3A%2F%2Fimages.zeno.fm%2FNIaZb6Abd5aX8bVFB-F7PouqC6x_e2tPDxStauSRC_M%2Frs%3Afit%3A240%3A240%2Fg%3Ace%3A0%3A0%2FaHR0cHM6Ly9zdHJlYW0tdG9vbHMuemVub21lZGlhLmNvbS9jb250ZW50L3N0YXRpb25zL2FneHpmbnBsYm04dGMzUmhkSE55TWdzU0NrRjFkR2hEYkdsbGJuUVlnSURnZ2FQcW9nc01DeElPVTNSaGRHbHZibEJ5YjJacGJHVVlnSURRMXR5U3BBb01vZ0VFZW1WdWJ3L2ltYWdlLz9yZXNpemU9MjQweDI0MCZ1cGRhdGVkPTE2NjE1ODEzNDUwMDA.webp&w=1920&q=75",
-      "homepage": "https://zeno.fm/radio/chill-fm/",
-      "streams": [
-        {
-          "url": "https://stream-61.zeno.fm/p2rk6a1pfg0uv?zs=vzCFMjdPQzq1cC0zehM5Aw&acu-uid=727435602967&triton-uid=cookie%3A83ca5b14-582e-4c12-a5ab-255cdb39e2cb",
+          "url": "https://netradio.live24.gr/athensdeejay",
           "codec": "mp3",
           "bitrate": 192,
           "priority": 1
         }
       ],
-      "popularity": 14,
+      "popularity": 17,
       "featured": false
     },
     {
-      "id": "bar-legend-radio",
-      "name": "Bar Legend Radio",
+      "id": "αρωμα-88-2",
+      "name": "'Αρωμα",
+      "name_el": "'Αρωμα",
+      "aliases": [],
+      "country": "GR",
+      "city": null,
+      "genres": [
+        "greek-pop"
+      ],
+      "frequency": {
+        "value": 88.2,
+        "unit": "MHz"
+      },
+      "logo": "https://resources.live24.gr/resources/images/stations/50872e8e-613b-4b92-95ca-60f862dfbc27.png",
+      "homepage": "https://aromafm.com/",
+      "streams": [
+        {
+          "url": "https://streams.enjoyfm.gr:48502/aroma.mp3",
+          "codec": "mp3",
+          "bitrate": 128,
+          "priority": 1
+        }
+      ],
+      "popularity": 17,
+      "featured": false
+    },
+    {
+      "id": "real-xmas",
+      "name": "Real Xmas",
       "name_el": null,
       "aliases": [],
       "country": "GR",
@@ -1739,17 +1670,17 @@
         "international"
       ],
       "frequency": null,
-      "logo": null,
-      "homepage": "https://www.barlegendradio.net/",
+      "logo": "https://live24.gr/resrc/styles/custom-popups/realchristmas/main-graphic.png?2",
+      "homepage": "https://live24.gr/radio/realchristmas.jsp",
       "streams": [
         {
-          "url": "https://solid24.streamupsolutions.com/proxy/nilxzqeg?mp=/stream",
+          "url": "https://realxmas.live24.gr/realxmas",
           "codec": "mp3",
-          "bitrate": 320,
+          "bitrate": 192,
           "priority": 1
         }
       ],
-      "popularity": 14,
+      "popularity": 17,
       "featured": false
     },
     {
@@ -1779,12 +1710,39 @@
           "priority": 1
         }
       ],
-      "popularity": 14,
+      "popularity": 17,
       "featured": true
     },
     {
-      "id": "radio-art-jazz-piano",
-      "name": "Radio Art - Jazz Piano",
+      "id": "hit-88-9",
+      "name": "HiT",
+      "name_el": null,
+      "aliases": [],
+      "country": "GR",
+      "city": null,
+      "genres": [
+        "international"
+      ],
+      "frequency": {
+        "value": 88.9,
+        "unit": "MHz"
+      },
+      "logo": "https://resources.live24.gr/resources/images/stations/0ee12f2d-3bbc-4d01-befc-b8edc3c229b6.jpg",
+      "homepage": "https://www.hit889.gr/",
+      "streams": [
+        {
+          "url": "https://n10a-eu.rcs.revma.com/e4661aft4c3vv?rj-ttl=5&rj-tok=AAABnRbVaDAA1aczyKJ3F05MOw",
+          "codec": "aac",
+          "bitrate": 0,
+          "priority": 1
+        }
+      ],
+      "popularity": 17,
+      "featured": false
+    },
+    {
+      "id": "bar-legend-radio",
+      "name": "Bar Legend Radio",
       "name_el": null,
       "aliases": [],
       "country": "GR",
@@ -1793,46 +1751,46 @@
         "international"
       ],
       "frequency": null,
-      "logo": "https://www.radioart.com/favicon.ico",
-      "homepage": "https://www.radioart.com/",
+      "logo": null,
+      "homepage": "https://www.barlegendradio.net/",
       "streams": [
         {
-          "url": "https://live.radioart.com/fJazz_piano.mp3",
+          "url": "https://solid24.streamupsolutions.com/proxy/nilxzqeg?mp=/stream",
           "codec": "mp3",
-          "bitrate": 96,
+          "bitrate": 320,
           "priority": 1
         }
       ],
-      "popularity": 13,
+      "popularity": 16,
       "featured": false
     },
     {
-      "id": "radio-art-philip-glass",
-      "name": "Radio Art - Philip Glass",
+      "id": "1st-greek-classical-flac-radio-lossless",
+      "name": "1st Greek Classical FLAC Radio Lossless",
       "name_el": null,
       "aliases": [],
       "country": "GR",
       "city": null,
       "genres": [
-        "international"
+        "greek-pop"
       ],
       "frequency": null,
-      "logo": "https://www.radioart.com/images/channels/172_philip_glass-600x400.jpg",
-      "homepage": "https://www.radioart.com/I",
+      "logo": "https://newageradio.gr/1st_Greek_Classical_FLAC_Radio_2200x2200.png",
+      "homepage": "https://newageradio.gr/",
       "streams": [
         {
-          "url": "https://live.radioart.com/fPhilip_glass.mp3",
-          "codec": "mp3",
-          "bitrate": 96,
+          "url": "https://stream.newageradio.gr/listen/classical/radio.flac",
+          "codec": "ogg",
+          "bitrate": 128,
           "priority": 1
         }
       ],
-      "popularity": 13,
+      "popularity": 16,
       "featured": false
     },
     {
-      "id": "1st-greek-folk-flac-radio-lossless",
-      "name": "1st Greek Folk FLAC Radio Lossless",
+      "id": "1st-greek-folk-flac-radio-aac",
+      "name": "1st Greek Folk FLAC Radio AAC+",
       "name_el": null,
       "aliases": [],
       "country": "GR",
@@ -1846,13 +1804,215 @@
       "homepage": "https://newageradio.gr/",
       "streams": [
         {
-          "url": "https://stream.newageradio.gr/listen/folk_gr/radio.flac",
+          "url": "https://stream.newageradio.gr/listen/folk_gr/radio.aac",
+          "codec": "aac",
+          "bitrate": 320,
+          "priority": 1
+        }
+      ],
+      "popularity": 16,
+      "featured": false
+    },
+    {
+      "id": "radio-art-roots-reggae",
+      "name": "Radio Art - Roots Reggae",
+      "name_el": null,
+      "aliases": [],
+      "country": "GR",
+      "city": null,
+      "genres": [
+        "international"
+      ],
+      "frequency": null,
+      "logo": "https://www.radioart.com/images/channels/Roots_reggae.jpg",
+      "homepage": "https://www.radioart.com/",
+      "streams": [
+        {
+          "url": "https://live.radioart.com/fRoots_reggae.mp3",
+          "codec": "mp3",
+          "bitrate": 96,
+          "priority": 1
+        }
+      ],
+      "popularity": 16,
+      "featured": false
+    },
+    {
+      "id": "blues-radio",
+      "name": "Blues Radio",
+      "name_el": null,
+      "aliases": [],
+      "country": "GR",
+      "city": null,
+      "genres": [
+        "international"
+      ],
+      "frequency": null,
+      "logo": null,
+      "homepage": "https://bluesradio.gr/",
+      "streams": [
+        {
+          "url": "https://i4.streams.ovh/sc/bluesrad/stream",
+          "codec": "mp3",
+          "bitrate": 320,
+          "priority": 1
+        }
+      ],
+      "popularity": 16,
+      "featured": false
+    },
+    {
+      "id": "sokfm-104-8",
+      "name": "SokFM",
+      "name_el": null,
+      "aliases": [],
+      "country": "GR",
+      "city": null,
+      "genres": [
+        "greek-pop"
+      ],
+      "frequency": {
+        "value": 104.8,
+        "unit": "MHz"
+      },
+      "logo": null,
+      "homepage": "https://lalala.gr/",
+      "streams": [
+        {
+          "url": "https://stream.radiojar.com/zeqcyyvu48hvv",
+          "codec": "aac",
+          "bitrate": 0,
+          "priority": 1
+        }
+      ],
+      "popularity": 15,
+      "featured": false
+    },
+    {
+      "id": "1st-greek-hits-flac-non-stop-radio",
+      "name": "1st Greek Hits FLAC Non-Stop Radio",
+      "name_el": null,
+      "aliases": [],
+      "country": "GR",
+      "city": null,
+      "genres": [
+        "laiko",
+        "greek-pop"
+      ],
+      "frequency": null,
+      "logo": "https://newageradio.gr/Greek_Hits_1200x1200.png",
+      "homepage": "https://newageradio.gr/",
+      "streams": [
+        {
+          "url": "https://stream.newageradio.gr/listen/flac_gr/radio.aac",
+          "codec": "aac",
+          "bitrate": 320,
+          "priority": 1
+        }
+      ],
+      "popularity": 15,
+      "featured": false
+    },
+    {
+      "id": "1st-greek-hits-flac-radio-lossless",
+      "name": "1st Greek Hits FLAC Radio Lossless",
+      "name_el": null,
+      "aliases": [],
+      "country": "GR",
+      "city": null,
+      "genres": [
+        "greek-pop"
+      ],
+      "frequency": null,
+      "logo": "https://newageradio.gr/Greek_Hits_1200x1200.png",
+      "homepage": "https://newageradio.gr/",
+      "streams": [
+        {
+          "url": "https://stream.newageradio.gr/listen/flac_gr/radio.flac",
           "codec": "ogg",
           "bitrate": 128,
           "priority": 1
         }
       ],
-      "popularity": 13,
+      "popularity": 15,
+      "featured": false
+    },
+    {
+      "id": "metal-lab",
+      "name": "Metal Lab",
+      "name_el": null,
+      "aliases": [],
+      "country": "GR",
+      "city": null,
+      "genres": [
+        "international"
+      ],
+      "frequency": null,
+      "logo": "https://zeno.fm/favicon.ico",
+      "homepage": "https://zeno.fm/radio/metal-lab-radio/",
+      "streams": [
+        {
+          "url": "https://stream-42.zeno.fm/x7e4uu23dm8uv?zs=p2fXqIYZTZyw7qnWV8s4uQ&acu-uid=727435602967&triton-uid=cookie%3A83ca5b14-582e-4c12-a5ab-255cdb39e2cb",
+          "codec": "mp3",
+          "bitrate": 128,
+          "priority": 1
+        }
+      ],
+      "popularity": 15,
+      "featured": false
+    },
+    {
+      "id": "hit-ellinikos",
+      "name": "Hit Ellinikos",
+      "name_el": null,
+      "aliases": [],
+      "country": "GR",
+      "city": null,
+      "genres": [
+        "greek-pop"
+      ],
+      "frequency": null,
+      "logo": null,
+      "homepage": "http://hitradio.website/",
+      "streams": [
+        {
+          "url": "https://solid9.streamupsolutions.com/proxy/zvbgdllc?mp=/stream",
+          "codec": "mp3",
+          "bitrate": 128,
+          "priority": 1
+        }
+      ],
+      "popularity": 15,
+      "featured": false
+    },
+    {
+      "id": "rainbow-89",
+      "name": "Rainbow 89 Μπλε",
+      "name_el": "Rainbow 89 Μπλε",
+      "aliases": [],
+      "country": "GR",
+      "city": null,
+      "genres": [
+        "greek-pop"
+      ],
+      "frequency": null,
+      "logo": "https://resources.live24.gr/resources/images/stations/6a29d644-eaca-4282-89b1-468d4504cf65.png",
+      "homepage": "https://89rainbow.gr/",
+      "streams": [
+        {
+          "url": "https://n06.radiojar.com/akf7zea5kzuvv?rj-ttl=5&rj-tok=AAABjW_i2S8Az6X2ujnqoLooNA",
+          "codec": "mp3",
+          "bitrate": 0,
+          "priority": 1
+        },
+        {
+          "url": "https://stream.radiojar.com/akf7zea5kzuvv",
+          "codec": "mp3",
+          "bitrate": 0,
+          "priority": 2
+        }
+      ],
+      "popularity": 15,
       "featured": false
     },
     {
@@ -1879,39 +2039,66 @@
           "priority": 1
         }
       ],
-      "popularity": 12,
+      "popularity": 14,
       "featured": false
     },
     {
-      "id": "διεση-101-3",
-      "name": "Δίεση",
-      "name_el": "Δίεση",
+      "id": "rock-105-5",
+      "name": "Rock",
+      "name_el": null,
       "aliases": [],
       "country": "GR",
       "city": null,
       "genres": [
-        "greek-pop"
+        "international"
       ],
       "frequency": {
-        "value": 101.3,
+        "value": 105.5,
         "unit": "MHz"
       },
-      "logo": "https://www.radio.net/175/diesi.png?version=13ec69f804a5fbb7d6b5b74456c940960b14425a",
-      "homepage": "https://diesi.gr/",
+      "logo": "https://resources.live24.gr/resources/images/stations/200d45ee-9c83-47b1-ac59-3aeeafbb7e41.jpg",
+      "homepage": "https://1055rock.gr/",
       "streams": [
         {
-          "url": "https://n40a-eu.rcs.revma.com/gkfwrhqxbfhvv?rj-ttl=5&rj-tok=AAABnRe7-WsA_lpg8q-UnaVe8w&7252=",
-          "codec": "aac",
-          "bitrate": 0,
+          "url": "https://radio.1055rock.gr:31056/live",
+          "codec": "mp3",
+          "bitrate": 128,
           "priority": 1
         }
       ],
-      "popularity": 12,
+      "popularity": 14,
       "featured": false
     },
     {
-      "id": "chillout-treepines",
-      "name": "Chillout TreePines",
+      "id": "imagine-radio-thessaloniki-greece-89-7",
+      "name": "Imagine Radio Thessaloniki Greece",
+      "name_el": null,
+      "aliases": [],
+      "country": "GR",
+      "city": null,
+      "genres": [
+        "international"
+      ],
+      "frequency": {
+        "value": 89.7,
+        "unit": "MHz"
+      },
+      "logo": "https://www.imagine897.gr/images/folder/logo1.png",
+      "homepage": "https://www.imagine897.gr/",
+      "streams": [
+        {
+          "url": "https://imagine897.radioca.st/stream",
+          "codec": "mp3",
+          "bitrate": 128,
+          "priority": 1
+        }
+      ],
+      "popularity": 14,
+      "featured": false
+    },
+    {
+      "id": "radio-art-philip-glass",
+      "name": "Radio Art - Philip Glass",
       "name_el": null,
       "aliases": [],
       "country": "GR",
@@ -1920,23 +2107,23 @@
         "international"
       ],
       "frequency": null,
-      "logo": null,
-      "homepage": "https://www.chillouttreepines.com/",
+      "logo": "https://www.radioart.com/images/channels/172_philip_glass-600x400.jpg",
+      "homepage": "https://www.radioart.com/I",
       "streams": [
         {
-          "url": "https://n07.radiojar.com/n4dzb3znn3quv.mp3?rj-ttl=5&rj-tok=AAABhNTTrbwAVrK_m_qtIxI5pQ",
+          "url": "https://live.radioart.com/fPhilip_glass.mp3",
           "codec": "mp3",
-          "bitrate": 0,
+          "bitrate": 96,
           "priority": 1
         }
       ],
-      "popularity": 12,
+      "popularity": 14,
       "featured": false
     },
     {
-      "id": "τακησ",
-      "name": "Τάκης",
-      "name_el": "Τάκης",
+      "id": "1st-greek-folk-flac-radio-lossless",
+      "name": "1st Greek Folk FLAC Radio Lossless",
+      "name_el": null,
       "aliases": [],
       "country": "GR",
       "city": null,
@@ -1945,17 +2132,42 @@
         "greek-pop"
       ],
       "frequency": null,
-      "logo": null,
-      "homepage": "http://radiotakhs.com/",
+      "logo": "https://newageradio.gr/1st_Greek_Folk_FLAC_Radio_2200x2200.png",
+      "homepage": "https://newageradio.gr/",
       "streams": [
         {
-          "url": "https://i9.streams.ovh/sc/radiotak/stream",
-          "codec": "mp3",
-          "bitrate": 320,
+          "url": "https://stream.newageradio.gr/listen/folk_gr/radio.flac",
+          "codec": "ogg",
+          "bitrate": 128,
           "priority": 1
         }
       ],
-      "popularity": 12,
+      "popularity": 14,
+      "featured": false
+    },
+    {
+      "id": "1st-greek-jazz-flac-radio",
+      "name": "1st Greek Jazz FLAC Radio",
+      "name_el": null,
+      "aliases": [],
+      "country": "GR",
+      "city": null,
+      "genres": [
+        "retro",
+        "greek-pop"
+      ],
+      "frequency": null,
+      "logo": "https://newageradio.gr/jazz_1024x1024.png",
+      "homepage": "https://newageradio.gr/",
+      "streams": [
+        {
+          "url": "https://stream.newageradio.gr/listen/jazz/radio.mp3",
+          "codec": "mp3",
+          "bitrate": 128,
+          "priority": 1
+        }
+      ],
+      "popularity": 14,
       "featured": false
     },
     {
@@ -1980,10 +2192,64 @@
           "codec": "mp3",
           "bitrate": 128,
           "priority": 1
+        },
+        {
+          "url": "https://n13.radiojar.com/tzcb5k453quvv?rj-ttl=5&rj-tok=AAABofgowdgA9uO390hUaG3vkA",
+          "codec": "aac",
+          "bitrate": 0,
+          "priority": 2
         }
       ],
-      "popularity": 12,
+      "popularity": 14,
       "featured": true
+    },
+    {
+      "id": "backtorave-old-school-techno-rave",
+      "name": "Backtorave - Old School Techno Rave",
+      "name_el": null,
+      "aliases": [],
+      "country": "GR",
+      "city": null,
+      "genres": [
+        "international"
+      ],
+      "frequency": null,
+      "logo": "https://www.backtorave.com/wp-content/uploads/2025/12/cropped-512x512-1-180x180.png",
+      "homepage": "https://www.backtorave.com/",
+      "streams": [
+        {
+          "url": "https://radiospromo.com/listen/tracksaudio.com_-_old_school/radio.mp3",
+          "codec": "mp3",
+          "bitrate": 128,
+          "priority": 1
+        }
+      ],
+      "popularity": 14,
+      "featured": false
+    },
+    {
+      "id": "chillout-treepines",
+      "name": "Chillout TreePines",
+      "name_el": null,
+      "aliases": [],
+      "country": "GR",
+      "city": null,
+      "genres": [
+        "international"
+      ],
+      "frequency": null,
+      "logo": null,
+      "homepage": "https://www.chillouttreepines.com/",
+      "streams": [
+        {
+          "url": "https://n07.radiojar.com/n4dzb3znn3quv.mp3?rj-ttl=5&rj-tok=AAABhNTTrbwAVrK_m_qtIxI5pQ",
+          "codec": "mp3",
+          "bitrate": 0,
+          "priority": 1
+        }
+      ],
+      "popularity": 13,
+      "featured": false
     },
     {
       "id": "omega-radio-greek-music",
@@ -2007,27 +2273,81 @@
           "priority": 1
         }
       ],
-      "popularity": 12,
+      "popularity": 13,
       "featured": false
     },
     {
-      "id": "mc45",
-      "name": "MC45",
+      "id": "1st-greek-classical-flac-radio-aac",
+      "name": "1st Greek Classical FLAC Radio AAC+",
       "name_el": null,
       "aliases": [],
       "country": "GR",
       "city": null,
       "genres": [
-        "international"
+        "greek-pop"
       ],
       "frequency": null,
-      "logo": "https://ui-avatars.com/api/?name=MC45&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
-      "homepage": null,
+      "logo": "https://newageradio.gr/1st_Greek_Classical_FLAC_Radio_2200x2200.png",
+      "homepage": "https://newageradio.gr/",
       "streams": [
         {
-          "url": "https://solid2.streamupsolutions.com/proxy/wddmcway/stream",
+          "url": "https://stream.newageradio.gr/listen/classical/radio.aac",
+          "codec": "aac",
+          "bitrate": 320,
+          "priority": 1
+        }
+      ],
+      "popularity": 13,
+      "featured": false
+    },
+    {
+      "id": "sfera-2",
+      "name": "Sfera",
+      "name_el": "Σφαίρα",
+      "aliases": [
+        "Sfera FM",
+        "Σφαίρα FM"
+      ],
+      "country": "GR",
+      "city": "Athens",
+      "genres": [
+        "greek-pop"
+      ],
+      "frequency": {
+        "value": 102.2,
+        "unit": "MHz"
+      },
+      "logo": "https://sfera.gr/assets/gifs/Sfera-gif.gif",
+      "homepage": "https://sfera.gr/",
+      "streams": [
+        {
+          "url": "https://sfera.live24.gr/sfera4132",
+          "codec": "aac",
+          "bitrate": 128,
+          "priority": 1
+        }
+      ],
+      "popularity": 12,
+      "featured": false
+    },
+    {
+      "id": "new-wave-80s-earth-radio",
+      "name": "New Wave 80s Earth Radio",
+      "name_el": null,
+      "aliases": [],
+      "country": "GR",
+      "city": null,
+      "genres": [
+        "retro"
+      ],
+      "frequency": null,
+      "logo": "https://new-wave-80s-earth-radio.mdn.live/favicon.ico",
+      "homepage": "https://new-wave-80s-earth-radio.mdn.live/radio-landing/new-wave-80s-earth-radio/",
+      "streams": [
+        {
+          "url": "https://stream.zeno.fm/uv6z1a5rxrhvv?n=c591a1f389cfb97e3358",
           "codec": "mp3",
-          "bitrate": 192,
+          "bitrate": 128,
           "priority": 1
         }
       ],
@@ -2059,131 +2379,8 @@
       "featured": false
     },
     {
-      "id": "makedonia-1386",
-      "name": "Makedonia 1386",
-      "name_el": null,
-      "aliases": [],
-      "country": "GR",
-      "city": null,
-      "genres": [
-        "laiko",
-        "greek-pop"
-      ],
-      "frequency": null,
-      "logo": null,
-      "homepage": "https://www.radiomakedonia1386.am/",
-      "streams": [
-        {
-          "url": "https://webinternetradio.eu:48238/",
-          "codec": "mp3",
-          "bitrate": 256,
-          "priority": 1
-        }
-      ],
-      "popularity": 11,
-      "featured": false
-    },
-    {
-      "id": "sky-radio",
-      "name": "Sky Radio",
-      "name_el": null,
-      "aliases": [],
-      "country": "GR",
-      "city": null,
-      "genres": [
-        "greek-pop"
-      ],
-      "frequency": null,
-      "logo": "https://cdn.e-radio.gr/logos/gr/big/skyradio992.jpg",
-      "homepage": "https://www.skyradio.gr/",
-      "streams": [
-        {
-          "url": "https://media.skyradio.gr:9920/stream",
-          "codec": "mp3",
-          "bitrate": 192,
-          "priority": 1
-        }
-      ],
-      "popularity": 11,
-      "featured": false
-    },
-    {
-      "id": "1st-greek-hits-flac-non-stop-radio",
-      "name": "1st Greek Hits FLAC Non-Stop Radio",
-      "name_el": null,
-      "aliases": [],
-      "country": "GR",
-      "city": null,
-      "genres": [
-        "laiko",
-        "greek-pop"
-      ],
-      "frequency": null,
-      "logo": "https://newageradio.gr/Greek_Hits_1200x1200.png",
-      "homepage": "https://newageradio.gr/",
-      "streams": [
-        {
-          "url": "https://stream.newageradio.gr/listen/flac_gr/radio.aac",
-          "codec": "aac",
-          "bitrate": 320,
-          "priority": 1
-        }
-      ],
-      "popularity": 11,
-      "featured": false
-    },
-    {
-      "id": "laiko-107",
-      "name": "Laiko 107",
-      "name_el": null,
-      "aliases": [],
-      "country": "GR",
-      "city": null,
-      "genres": [
-        "laiko",
-        "greek-pop"
-      ],
-      "frequency": null,
-      "logo": null,
-      "homepage": "http://www.facebook.com/laiko.radiofono.1",
-      "streams": [
-        {
-          "url": "https://stream-19.zeno.fm/58uqx820dnzuv?zs=OPfJ6wakTOq-2IVqejRhMg",
-          "codec": "mp3",
-          "bitrate": 128,
-          "priority": 1
-        }
-      ],
-      "popularity": 11,
-      "featured": false
-    },
-    {
-      "id": "new-wave-80s-earth-radio",
-      "name": "New Wave 80s Earth Radio",
-      "name_el": null,
-      "aliases": [],
-      "country": "GR",
-      "city": null,
-      "genres": [
-        "retro"
-      ],
-      "frequency": null,
-      "logo": "https://new-wave-80s-earth-radio.mdn.live/favicon.ico",
-      "homepage": "https://new-wave-80s-earth-radio.mdn.live/radio-landing/new-wave-80s-earth-radio/",
-      "streams": [
-        {
-          "url": "https://stream.zeno.fm/uv6z1a5rxrhvv?n=c591a1f389cfb97e3358",
-          "codec": "mp3",
-          "bitrate": 128,
-          "priority": 1
-        }
-      ],
-      "popularity": 11,
-      "featured": false
-    },
-    {
-      "id": "real-xmas",
-      "name": "Real Xmas",
+      "id": "psyndora-chillout",
+      "name": "Psyndora Chillout",
       "name_el": null,
       "aliases": [],
       "country": "GR",
@@ -2192,49 +2389,22 @@
         "international"
       ],
       "frequency": null,
-      "logo": "https://live24.gr/resrc/styles/custom-popups/realchristmas/main-graphic.png?2",
-      "homepage": "https://live24.gr/radio/realchristmas.jsp",
+      "logo": "https://www.psyndora.com/images/favicon-192x192.png",
+      "homepage": "https://www.psyndora.com/mobile_chill.html",
       "streams": [
         {
-          "url": "https://realxmas.live24.gr/realxmas",
-          "codec": "mp3",
-          "bitrate": 192,
-          "priority": 1
-        }
-      ],
-      "popularity": 11,
-      "featured": false
-    },
-    {
-      "id": "ble-93-3",
-      "name": "Ble Κοζάνη",
-      "name_el": "Ble Κοζάνη",
-      "aliases": [],
-      "country": "GR",
-      "city": null,
-      "genres": [
-        "greek-pop"
-      ],
-      "frequency": {
-        "value": 93.3,
-        "unit": "MHz"
-      },
-      "logo": "https://resources.live24.gr/resources/images/stations/bd0f2136-2606-47a1-b702-273144447c15.jpg",
-      "homepage": "https://www.ble.fm/",
-      "streams": [
-        {
-          "url": "https://radio.lancom.gr:9004/stream3?1706990199741",
+          "url": "https://cast.magicstreams.gr/sc/psychill/stream",
           "codec": "mp3",
           "bitrate": 128,
           "priority": 1
         }
       ],
-      "popularity": 11,
+      "popularity": 12,
       "featured": false
     },
     {
-      "id": "mi-sex",
-      "name": "MI SEX",
+      "id": "metalradio",
+      "name": "Metalradio",
       "name_el": null,
       "aliases": [],
       "country": "GR",
@@ -2243,133 +2413,59 @@
         "international"
       ],
       "frequency": null,
-      "logo": "https://ui-avatars.com/api/?name=MI+SEX&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+      "logo": "https://i0.wp.com/metalradio.gr/wp-content/uploads/2019/11/metalradiogr_logo.png?fit=1020%2C383&ssl=1",
+      "homepage": "https://metalradio.gr/",
+      "streams": [
+        {
+          "url": "https://cast2.asurahosting.com/proxy/devoqtec/stream",
+          "codec": "mp3",
+          "bitrate": 192,
+          "priority": 1
+        }
+      ],
+      "popularity": 12,
+      "featured": false
+    },
+    {
+      "id": "chordix-radio",
+      "name": "CHORDIX RADIO",
+      "name_el": null,
+      "aliases": [],
+      "country": "GR",
+      "city": null,
+      "genres": [
+        "international"
+      ],
+      "frequency": null,
+      "logo": "https://assets.clrd.net/uploads/logos/autodj/01a03d87-8851-78a6-9944-0da08c3be37b/5466cb00-13bf-472b-a48a-e99c6bae3b03-master-512x512.png",
+      "homepage": "https://chordixradio.com/",
+      "streams": [
+        {
+          "url": "https://icy.cloudrad.io/8c3be37b",
+          "codec": "mp3",
+          "bitrate": 128,
+          "priority": 1
+        }
+      ],
+      "popularity": 12,
+      "featured": false
+    },
+    {
+      "id": "mc45",
+      "name": "MC45",
+      "name_el": null,
+      "aliases": [],
+      "country": "GR",
+      "city": null,
+      "genres": [
+        "international"
+      ],
+      "frequency": null,
+      "logo": "https://ui-avatars.com/api/?name=MC45&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "homepage": null,
       "streams": [
         {
-          "url": "https://stream.zeno.fm/1r5idsxpeeltv",
-          "codec": "mp3",
-          "bitrate": 128,
-          "priority": 1
-        }
-      ],
-      "popularity": 11,
-      "featured": false
-    },
-    {
-      "id": "ορθοδοξιαπαναγοπουλοσ",
-      "name": "Ορθοδοξία Παναγόπουλος",
-      "name_el": "Ορθοδοξία Παναγόπουλος",
-      "aliases": [],
-      "country": "GR",
-      "city": null,
-      "genres": [
-        "greek-pop"
-      ],
-      "frequency": null,
-      "logo": "https://rasp35.ddnsfree.com/icons/pngpls.jpg",
-      "homepage": "https://rasp35.ddnsfree.com/",
-      "streams": [
-        {
-          "url": "https://rasp35.ddnsfree.com:3535/pngpls",
-          "codec": "mp3",
-          "bitrate": 32,
-          "priority": 1
-        }
-      ],
-      "popularity": 11,
-      "featured": false
-    },
-    {
-      "id": "ορθοδοξιασωτηροπουλοσ",
-      "name": "Ορθοδοξία Σωτηρόπουλος",
-      "name_el": "Ορθοδοξία Σωτηρόπουλος",
-      "aliases": [],
-      "country": "GR",
-      "city": null,
-      "genres": [
-        "greek-pop"
-      ],
-      "frequency": null,
-      "logo": "https://rasp35.ddnsfree.com/icons/strpls.jpg",
-      "homepage": "https://rasp35.ddnsfree.com/",
-      "streams": [
-        {
-          "url": "https://rasp35.ddnsfree.com:3535/strpls",
-          "codec": "mp3",
-          "bitrate": 32,
-          "priority": 1
-        }
-      ],
-      "popularity": 11,
-      "featured": false
-    },
-    {
-      "id": "1st-greek-classical-flac-radio-aac",
-      "name": "1st Greek Classical FLAC Radio AAC+",
-      "name_el": null,
-      "aliases": [],
-      "country": "GR",
-      "city": null,
-      "genres": [
-        "greek-pop"
-      ],
-      "frequency": null,
-      "logo": "https://newageradio.gr/1st_Greek_Classical_FLAC_Radio_2200x2200.png",
-      "homepage": "https://newageradio.gr/",
-      "streams": [
-        {
-          "url": "https://stream.newageradio.gr/listen/classical/radio.aac",
-          "codec": "aac",
-          "bitrate": 320,
-          "priority": 1
-        }
-      ],
-      "popularity": 11,
-      "featured": false
-    },
-    {
-      "id": "1st-greek-folk-flac-radio-aac",
-      "name": "1st Greek Folk FLAC Radio AAC+",
-      "name_el": null,
-      "aliases": [],
-      "country": "GR",
-      "city": null,
-      "genres": [
-        "laiko",
-        "greek-pop"
-      ],
-      "frequency": null,
-      "logo": "https://newageradio.gr/1st_Greek_Folk_FLAC_Radio_2200x2200.png",
-      "homepage": "https://newageradio.gr/",
-      "streams": [
-        {
-          "url": "https://stream.newageradio.gr/listen/folk_gr/radio.aac",
-          "codec": "aac",
-          "bitrate": 320,
-          "priority": 1
-        }
-      ],
-      "popularity": 11,
-      "featured": false
-    },
-    {
-      "id": "maistros-radio",
-      "name": "Maistros Radio",
-      "name_el": null,
-      "aliases": [],
-      "country": "GR",
-      "city": null,
-      "genres": [
-        "laiko",
-        "greek-pop"
-      ],
-      "frequency": null,
-      "logo": "https://maistrosmusic.gr/assets/radio/maistros-radio-cover.jpg",
-      "homepage": "https://maistrosmusic.gr/maistros-radio",
-      "streams": [
-        {
-          "url": "https://radio.maistrosmusic.gr/listen/maistros_radio/radio.mp3",
+          "url": "https://solid2.streamupsolutions.com/proxy/wddmcway/stream",
           "codec": "mp3",
           "bitrate": 192,
           "priority": 1
@@ -2379,8 +2475,8 @@
       "featured": false
     },
     {
-      "id": "backtorave-old-school-techno-rave",
-      "name": "Backtorave - Old School Techno Rave",
+      "id": "radio-art-smooth-bossa-nova",
+      "name": "Radio Art - Smooth Bossa Nova",
       "name_el": null,
       "aliases": [],
       "country": "GR",
@@ -2389,13 +2485,13 @@
         "international"
       ],
       "frequency": null,
-      "logo": "https://www.backtorave.com/wp-content/uploads/2025/12/cropped-512x512-1-180x180.png",
-      "homepage": "https://www.backtorave.com/",
+      "logo": "https://www.radioart.com/favicon.ico",
+      "homepage": "https://www.radioart.com/",
       "streams": [
         {
-          "url": "https://radiospromo.com/listen/tracksaudio.com_-_old_school/radio.mp3",
+          "url": "https://live.radioart.com/fSmooth_bossa_nova.mp3",
           "codec": "mp3",
-          "bitrate": 128,
+          "bitrate": 96,
           "priority": 1
         }
       ],
@@ -2403,8 +2499,32 @@
       "featured": false
     },
     {
-      "id": "my-radio-104-6",
-      "name": "My Radio",
+      "id": "play-lounge",
+      "name": "Play Lounge",
+      "name_el": null,
+      "aliases": [],
+      "country": "GR",
+      "city": null,
+      "genres": [
+        "international"
+      ],
+      "frequency": null,
+      "logo": "https://playradio.one/upload/favicon.ico",
+      "homepage": "https://playradio.one/",
+      "streams": [
+        {
+          "url": "https://stream.radiojar.com/n6frf0ct274tv",
+          "codec": "mp3",
+          "bitrate": 0,
+          "priority": 1
+        }
+      ],
+      "popularity": 11,
+      "featured": false
+    },
+    {
+      "id": "greca-99-4",
+      "name": "Greca",
       "name_el": null,
       "aliases": [],
       "country": "GR",
@@ -2413,16 +2533,16 @@
         "international"
       ],
       "frequency": {
-        "value": 104.6,
+        "value": 99.4,
         "unit": "MHz"
       },
-      "logo": "https://www.myradio1046.fm/wp-content/themes/whsk_myradio/common/icons/android-icon-192x192.png",
-      "homepage": "https://www.myradio1046.fm/",
+      "logo": "https://greca994.gr/wp-content/uploads/2020/06/Greca-Καλή-Ποιότητα.jpg",
+      "homepage": "https://greca994.gr/",
       "streams": [
         {
-          "url": "https://streaming.myradio1046.fm/myradio1046",
+          "url": "https://greca994.radiohost.ovh/9043/stream",
           "codec": "mp3",
-          "bitrate": 192,
+          "bitrate": 320,
           "priority": 1
         }
       ],
@@ -2430,23 +2550,146 @@
       "featured": false
     },
     {
-      "id": "ert-radio-80s",
-      "name": "ERT Radio 80s",
+      "id": "galaxy-music-the-rock-metal-ballads",
+      "name": "Galaxy Music The Rock Metal Ballads",
       "name_el": null,
       "aliases": [],
       "country": "GR",
       "city": null,
       "genres": [
-        "retro"
+        "international"
+      ],
+      "frequency": null,
+      "logo": "https://www.wix.com/favicon.ico",
+      "homepage": "https://alexiou.wixsite.com/radiogalaxy",
+      "streams": [
+        {
+          "url": "https://stream-52.zeno.fm/fe300c1tpuhvv?zs=ecFJNTpkQXKgNdGJebEOUQ",
+          "codec": "mp3",
+          "bitrate": 128,
+          "priority": 1
+        }
+      ],
+      "popularity": 11,
+      "featured": false
+    },
+    {
+      "id": "1st-greek-new-age-flac-radio-aac",
+      "name": "1st Greek New Age FLAC Radio AAC+",
+      "name_el": null,
+      "aliases": [],
+      "country": "GR",
+      "city": null,
+      "genres": [
+        "greek-pop"
+      ],
+      "frequency": null,
+      "logo": "https://newageradio.gr/Greek_New_Age_1200x1200.png",
+      "homepage": "https://newageradio.gr/",
+      "streams": [
+        {
+          "url": "https://stream.newageradio.gr/listen/hq/radio.aac",
+          "codec": "aac",
+          "bitrate": 320,
+          "priority": 1
+        }
+      ],
+      "popularity": 11,
+      "featured": false
+    },
+    {
+      "id": "skglobe-senses",
+      "name": "SKGLOBE SENSES",
+      "name_el": null,
+      "aliases": [],
+      "country": "GR",
+      "city": null,
+      "genres": [
+        "international"
       ],
       "frequency": null,
       "logo": null,
-      "homepage": "https://www.ertecho.gr/radio/radio80s/",
+      "homepage": "https://skglobe.net/",
       "streams": [
         {
-          "url": "https://radiostreaming.ert.gr/radio-80s",
+          "url": "https://smartstream.link/senses",
+          "codec": "aac",
+          "bitrate": 64,
+          "priority": 1
+        }
+      ],
+      "popularity": 11,
+      "featured": false
+    },
+    {
+      "id": "swu-fm",
+      "name": "SWU FM",
+      "name_el": null,
+      "aliases": [],
+      "country": "GR",
+      "city": null,
+      "genres": [
+        "international"
+      ],
+      "frequency": null,
+      "logo": "https://image.rinse.fm/_/Mobile_2025-01-06-104951_hyzv.png?w=1200",
+      "homepage": "https://www.rinse.fm/channels/swu",
+      "streams": [
+        {
+          "url": "https://admin.stream.rinse.fm/proxy/swu/stream",
           "codec": "mp3",
-          "bitrate": 256,
+          "bitrate": 128,
+          "priority": 1
+        }
+      ],
+      "popularity": 11,
+      "featured": false
+    },
+    {
+      "id": "fidelio-erotica",
+      "name": "Fidelio Erotica",
+      "name_el": null,
+      "aliases": [],
+      "country": "GR",
+      "city": null,
+      "genres": [
+        "international"
+      ],
+      "frequency": null,
+      "logo": "https://zeno.fm/static/icons/apple-icon-120x120.png",
+      "homepage": "https://zeno.fm/radio/fidelio_erotica/",
+      "streams": [
+        {
+          "url": "https://stream-59.zeno.fm/98g6y8a8m5zuv?zs=umdG3XPaRUm8qVwFMWMM3Q&acu-uid=727435602967&triton-uid=cookie%3A83ca5b14-582e-4c12-a5ab-255cdb39e2cb",
+          "codec": "mp3",
+          "bitrate": 128,
+          "priority": 1
+        }
+      ],
+      "popularity": 11,
+      "featured": false
+    },
+    {
+      "id": "διεση-101-3",
+      "name": "Δίεση",
+      "name_el": "Δίεση",
+      "aliases": [],
+      "country": "GR",
+      "city": null,
+      "genres": [
+        "greek-pop"
+      ],
+      "frequency": {
+        "value": 101.3,
+        "unit": "MHz"
+      },
+      "logo": "https://www.radio.net/175/diesi.png?version=13ec69f804a5fbb7d6b5b74456c940960b14425a",
+      "homepage": "https://diesi.gr/",
+      "streams": [
+        {
+          "url": "https://n40a-eu.rcs.revma.com/gkfwrhqxbfhvv?rj-ttl=5&rj-tok=AAABnRe7-WsA_lpg8q-UnaVe8w&7252=",
+          "codec": "aac",
+          "bitrate": 0,
           "priority": 1
         }
       ],
@@ -2454,22 +2697,25 @@
       "featured": false
     },
     {
-      "id": "1st-greek-hits-flac-radio-lossless",
-      "name": "1st Greek Hits FLAC Radio Lossless",
-      "name_el": null,
+      "id": "ραδιοθεσσαλονικη-94-5",
+      "name": "Ράδιο Θεσσαλονίκη",
+      "name_el": "Ράδιο Θεσσαλονίκη",
       "aliases": [],
       "country": "GR",
       "city": null,
       "genres": [
         "greek-pop"
       ],
-      "frequency": null,
-      "logo": "https://newageradio.gr/Greek_Hits_1200x1200.png",
-      "homepage": "https://newageradio.gr/",
+      "frequency": {
+        "value": 94.5,
+        "unit": "MHz"
+      },
+      "logo": null,
+      "homepage": "https://www.rthess.gr/",
       "streams": [
         {
-          "url": "https://stream.newageradio.gr/listen/flac_gr/radio.flac",
-          "codec": "ogg",
+          "url": "https://eu7.fastcast4u.com/proxy/nmarog02?mp=/1",
+          "codec": "mp3",
           "bitrate": 128,
           "priority": 1
         }
@@ -2478,8 +2724,32 @@
       "featured": false
     },
     {
-      "id": "imagine-radio-thessaloniki-greece-89-7",
-      "name": "Imagine Radio Thessaloniki Greece",
+      "id": "1st-greek-new-age-flac-radio",
+      "name": "1st Greek New Age FLAC Radio",
+      "name_el": null,
+      "aliases": [],
+      "country": "GR",
+      "city": null,
+      "genres": [
+        "greek-pop"
+      ],
+      "frequency": null,
+      "logo": "https://newageradio.gr/*",
+      "homepage": "https://newageradio.gr/",
+      "streams": [
+        {
+          "url": "https://stream.newageradio.gr/listen/hq/radio.mp3",
+          "codec": "mp3",
+          "bitrate": 128,
+          "priority": 1
+        }
+      ],
+      "popularity": 10,
+      "featured": false
+    },
+    {
+      "id": "music-89-2",
+      "name": "MUSIC",
       "name_el": null,
       "aliases": [],
       "country": "GR",
@@ -2488,14 +2758,69 @@
         "international"
       ],
       "frequency": {
-        "value": 89.7,
+        "value": 89.2,
         "unit": "MHz"
       },
-      "logo": "https://www.imagine897.gr/images/folder/logo1.png",
-      "homepage": "https://www.imagine897.gr/",
+      "logo": "https://www.music892.gr/assets/icons/MUSIC_LOGO.png",
+      "homepage": "https://www.music892.gr/",
       "streams": [
         {
-          "url": "https://imagine897.radioca.st/stream",
+          "url": "https://netradio.live24.gr/music892",
+          "codec": "mp3",
+          "bitrate": 128,
+          "priority": 1
+        }
+      ],
+      "popularity": 10,
+      "featured": false
+    },
+    {
+      "id": "fun-radio-104-3",
+      "name": "Fun Radio",
+      "name_el": null,
+      "aliases": [],
+      "country": "GR",
+      "city": null,
+      "genres": [
+        "retro",
+        "international"
+      ],
+      "frequency": {
+        "value": 104.3,
+        "unit": "MHz"
+      },
+      "logo": "https://i.postimg.cc/HkLbgCJ6/FUN1043-upload-ready.jpg",
+      "homepage": "https://www.funfm.gr/",
+      "streams": [
+        {
+          "url": "https://solid9.streamupsolutions.com/proxy/wpgqrttp?mp=/stream",
+          "codec": "mp3",
+          "bitrate": 128,
+          "priority": 1
+        }
+      ],
+      "popularity": 10,
+      "featured": false
+    },
+    {
+      "id": "seven-news-94-4",
+      "name": "Seven News",
+      "name_el": null,
+      "aliases": [],
+      "country": "GR",
+      "city": null,
+      "genres": [
+        "news-talk"
+      ],
+      "frequency": {
+        "value": 94.4,
+        "unit": "MHz"
+      },
+      "logo": null,
+      "homepage": "http://evdomimera.gr/",
+      "streams": [
+        {
+          "url": "https://i5.streams.ovh:14030/live",
           "codec": "mp3",
           "bitrate": 128,
           "priority": 1
@@ -2535,30 +2860,6 @@
       "featured": false
     },
     {
-      "id": "metal-lab",
-      "name": "Metal Lab",
-      "name_el": null,
-      "aliases": [],
-      "country": "GR",
-      "city": null,
-      "genres": [
-        "international"
-      ],
-      "frequency": null,
-      "logo": "https://zeno.fm/favicon.ico",
-      "homepage": "https://zeno.fm/radio/metal-lab-radio/",
-      "streams": [
-        {
-          "url": "https://stream-42.zeno.fm/x7e4uu23dm8uv?zs=p2fXqIYZTZyw7qnWV8s4uQ&acu-uid=727435602967&triton-uid=cookie%3A83ca5b14-582e-4c12-a5ab-255cdb39e2cb",
-          "codec": "mp3",
-          "bitrate": 128,
-          "priority": 1
-        }
-      ],
-      "popularity": 10,
-      "featured": false
-    },
-    {
       "id": "ellinikos-radioportal",
       "name": "ELLINIKOS - radioportal",
       "name_el": null,
@@ -2577,6 +2878,82 @@
           "url": "https://stream.radioportal.gr/radioportal",
           "codec": "mp3",
           "bitrate": 128,
+          "priority": 1
+        }
+      ],
+      "popularity": 10,
+      "featured": false
+    },
+    {
+      "id": "dalkas-88-2",
+      "name": "DALKAS",
+      "name_el": null,
+      "aliases": [],
+      "country": "GR",
+      "city": null,
+      "genres": [
+        "international"
+      ],
+      "frequency": {
+        "value": 88.2,
+        "unit": "MHz"
+      },
+      "logo": null,
+      "homepage": "http://www.dalkas.gr/",
+      "streams": [
+        {
+          "url": "https://stream.radiojar.com/pr9r38w802hvv",
+          "codec": "aac",
+          "bitrate": 0,
+          "priority": 1
+        }
+      ],
+      "popularity": 10,
+      "featured": false
+    },
+    {
+      "id": "rock-radio-the-night-of-the-following-day",
+      "name": "Rock Radio The Night Of The Following Day",
+      "name_el": null,
+      "aliases": [],
+      "country": "GR",
+      "city": null,
+      "genres": [
+        "international"
+      ],
+      "frequency": null,
+      "logo": null,
+      "homepage": "http://onlinerockradio.com/",
+      "streams": [
+        {
+          "url": "https://stream.onlinerockradio.com/perdxnk0xwzuv",
+          "codec": "mp3",
+          "bitrate": 128,
+          "priority": 1
+        }
+      ],
+      "popularity": 10,
+      "featured": false
+    },
+    {
+      "id": "high-hood-radio",
+      "name": "High Hood Radio",
+      "name_el": null,
+      "aliases": [],
+      "country": "GR",
+      "city": null,
+      "genres": [
+        "retro",
+        "international"
+      ],
+      "frequency": null,
+      "logo": "https://scontent.fath6-1.fna.fbcdn.net/v/t39.99422-6/927575915_1785268555874556_3852964183502411239_n.png?stp=dst-jpg_tt6&cstp=mx1083x1086&ctp=s1083x1086&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=6ee11a&_nc_ohc=7KnJbBi6lXYQ7kNvwFUhDkh&_nc_oc=AdqC_xAGaurxZjacP_IPjGZaVkrlYmEhO3djFAEg1a_PbPNHRfX6K4Tdonryz7yuuoD0daF0w77yYD2Y9cbgL7qL&_nc_zt=14&_nc_ht=scontent.fath6-1.fna&_nc_gid=zBSsfkZPc7GijyQtuFzvVw&_nc_ss=7b3a8&oh=00_AQUpxETNfLZMh1SJMiETm3JFAStfmRElHtdfQzSm29a8MA&oe=6B1928B7",
+      "homepage": "https://high-hood.com/",
+      "streams": [
+        {
+          "url": "https://servidor23-3.brlogic.com:7162/live",
+          "codec": "mp3",
+          "bitrate": 192,
           "priority": 1
         }
       ],
@@ -2608,21 +2985,48 @@
       "featured": false
     },
     {
-      "id": "ρεμπετικογιαλιγουσ",
-      "name": "Ρεμπέτικο για λίγους",
-      "name_el": "Ρεμπέτικο για λίγους",
+      "id": "radio-art-baby-sleep",
+      "name": "Radio Art - Baby Sleep",
+      "name_el": null,
       "aliases": [],
       "country": "GR",
       "city": null,
       "genres": [
-        "greek-pop"
+        "international"
       ],
       "frequency": null,
-      "logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiyKDyi698zBn5VdVEAM-ikPZTZukadkwWvpyR9SSqYZB62BmYdN461THNl3ibErvA77UfoWrm9ZbitcvWwQNQu3mou4rWl9ekRk3crUDrNIaTy_AjLkHgj-0oNUGx_fLBEVaLgCntdvvQ/s400/rempetiko-gia-ligous.jpg",
-      "homepage": "https://rempetikogialigous.gr/",
+      "logo": "https://cdn.radioart.com/images/channels/140_baby_sleep-600x400.jpg",
+      "homepage": "https://www.radioart.com/",
       "streams": [
         {
-          "url": "https://stream-177.zeno.fm/wqcp8gq67vzuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ3cWNwOGdxNjd2enV2IiwiaG9zdCI6InN0cmVhbS0xNzcuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6Imd3bDUyOGR0UzJxWXkzX0xwUkdJVGciLCJpYXQiOjE3NzQ2NzYwNTYsImV4cCI6MTc3NDY3NjExNn0.Zj53dXOszIlXNR6FQQotK2mPos1MLdXqCDRf5rm97zE",
+          "url": "https://air.radioart.online/fBaby_sleep.mp3",
+          "codec": "mp3",
+          "bitrate": 96,
+          "priority": 1
+        }
+      ],
+      "popularity": 10,
+      "featured": false
+    },
+    {
+      "id": "republic-100-3",
+      "name": "Republic",
+      "name_el": null,
+      "aliases": [],
+      "country": "GR",
+      "city": null,
+      "genres": [
+        "international"
+      ],
+      "frequency": {
+        "value": 100.3,
+        "unit": "MHz"
+      },
+      "logo": "https://resources.live24.gr/resources/images/stations/548cc5b1-bf78-4b02-8f88-54af327d9916.png",
+      "homepage": "https://republicradio.gr/",
+      "streams": [
+        {
+          "url": "https://netradio.live24.gr/republicthess",
           "codec": "mp3",
           "bitrate": 128,
           "priority": 1
@@ -2632,8 +3036,8 @@
       "featured": false
     },
     {
-      "id": "greca-99-4",
-      "name": "Greca",
+      "id": "cosmoradio-95-1",
+      "name": "Cosmoradio",
       "name_el": null,
       "aliases": [],
       "country": "GR",
@@ -2642,38 +3046,14 @@
         "international"
       ],
       "frequency": {
-        "value": 99.4,
+        "value": 95.1,
         "unit": "MHz"
       },
-      "logo": "https://greca994.gr/wp-content/uploads/2020/06/Greca-Καλή-Ποιότητα.jpg",
-      "homepage": "https://greca994.gr/",
+      "logo": "https://www.cosmoradio.gr/images/folder/favicon.ico",
+      "homepage": "https://www.cosmoradio.gr/",
       "streams": [
         {
-          "url": "https://greca994.radiohost.ovh/9043/stream",
-          "codec": "mp3",
-          "bitrate": 320,
-          "priority": 1
-        }
-      ],
-      "popularity": 10,
-      "featured": false
-    },
-    {
-      "id": "paros-radio",
-      "name": "Paros Radio",
-      "name_el": null,
-      "aliases": [],
-      "country": "GR",
-      "city": null,
-      "genres": [
-        "international"
-      ],
-      "frequency": null,
-      "logo": "https://images.zeno.fm/g_Qownn-E9FdKx7G3eeSD9IJlIsq87Oq5ZhAYq-EEZU/rs:fit:500:500/g:ce:0:0/aHR0cHM6Ly9zdHJlYW0tdG9vbHMuemVub21lZGlhLmNvbS9jb250ZW50L3N0YXRpb25zLzUzMjA3MDU2LTg3OTYtNDQwOC05ZGRiLWU1NGNjYmM2NjcxMC9pbWFnZS8_dXBkYXRlZD0xNjkwMDQ0NDIzMDAw.webp",
-      "homepage": "https://paros-radio.blogspot.com/",
-      "streams": [
-        {
-          "url": "https://stream-150.zeno.fm/xw88vthshwwvv?zs=3Z-TUYjNSZS2HN47LtZKZQ",
+          "url": "https://eco.onestreaming.com/proxy/cosmoradio/stream",
           "codec": "mp3",
           "bitrate": 128,
           "priority": 1
@@ -2683,42 +3063,8 @@
       "featured": false
     },
     {
-      "id": "πειρατικοσ-99-5",
-      "name": "Πειρατικός",
-      "name_el": "Πειρατικός",
-      "aliases": [],
-      "country": "GR",
-      "city": null,
-      "genres": [
-        "laiko",
-        "retro"
-      ],
-      "frequency": {
-        "value": 99.5,
-        "unit": "MHz"
-      },
-      "logo": "https://resources.live24.gr/resources/images/stations/dd64c89b-d42a-4c98-b2ee-ac7b9899e6c8.png",
-      "homepage": "https://www.peiratikos.com/",
-      "streams": [
-        {
-          "url": "https://shoutcast.k-planet.eu/9800/stream;",
-          "codec": "mp3",
-          "bitrate": 192,
-          "priority": 1
-        },
-        {
-          "url": "https://shoutcast.k-planet.eu/9800/stream",
-          "codec": "mp3",
-          "bitrate": 192,
-          "priority": 2
-        }
-      ],
-      "popularity": 10,
-      "featured": false
-    },
-    {
-      "id": "skglobe-senses",
-      "name": "SKGLOBE SENSES",
+      "id": "disco-net-radio-athens",
+      "name": "Disco Net Radio Athens",
       "name_el": null,
       "aliases": [],
       "country": "GR",
@@ -2728,12 +3074,12 @@
       ],
       "frequency": null,
       "logo": null,
-      "homepage": "https://skglobe.net/",
+      "homepage": "http://disco-net-radio6.webnode.gr/",
       "streams": [
         {
-          "url": "https://smartstream.link/senses",
-          "codec": "aac",
-          "bitrate": 64,
+          "url": "https://stream1.468.gr/8004/stream",
+          "codec": "mp3",
+          "bitrate": 192,
           "priority": 1
         }
       ],
@@ -2741,8 +3087,8 @@
       "featured": false
     },
     {
-      "id": "vari-fm",
-      "name": "Vari FM",
+      "id": "makedonia-1386",
+      "name": "Makedonia 1386",
       "name_el": null,
       "aliases": [],
       "country": "GR",
@@ -2752,85 +3098,13 @@
         "greek-pop"
       ],
       "frequency": null,
-      "logo": "https://resources.live24.gr/resources/images/stations/a4d78c6e-a220-4edc-862f-e65c0a1330ea.png",
-      "homepage": "https://www.varifm.gr/",
+      "logo": null,
+      "homepage": "https://www.radiomakedonia1386.am/",
       "streams": [
         {
-          "url": "https://eu8.fastcast4u.com/proxy/varifm?mp=/1",
+          "url": "https://webinternetradio.eu:48238/",
           "codec": "mp3",
-          "bitrate": 96,
-          "priority": 1
-        }
-      ],
-      "popularity": 9,
-      "featured": false
-    },
-    {
-      "id": "radio-art-roots-reggae",
-      "name": "Radio Art - Roots Reggae",
-      "name_el": null,
-      "aliases": [],
-      "country": "GR",
-      "city": null,
-      "genres": [
-        "international"
-      ],
-      "frequency": null,
-      "logo": "https://www.radioart.com/images/channels/Roots_reggae.jpg",
-      "homepage": "https://www.radioart.com/",
-      "streams": [
-        {
-          "url": "https://live.radioart.com/fRoots_reggae.mp3",
-          "codec": "mp3",
-          "bitrate": 96,
-          "priority": 1
-        }
-      ],
-      "popularity": 9,
-      "featured": false
-    },
-    {
-      "id": "radio-art-guitar-for-sleep",
-      "name": "Radio Art - Guitar for Sleep",
-      "name_el": null,
-      "aliases": [],
-      "country": "GR",
-      "city": null,
-      "genres": [
-        "international"
-      ],
-      "frequency": null,
-      "logo": "https://cdn.radioart.com/images/channels/138_guitar_for_s-600x400.jpg",
-      "homepage": "https://www.radioart.com/",
-      "streams": [
-        {
-          "url": "https://air.radioart.online/fGuitar_for_sleep.mp3",
-          "codec": "mp3",
-          "bitrate": 96,
-          "priority": 1
-        }
-      ],
-      "popularity": 9,
-      "featured": false
-    },
-    {
-      "id": "alepou-radio",
-      "name": "Alepou Radio",
-      "name_el": null,
-      "aliases": [],
-      "country": "GR",
-      "city": null,
-      "genres": [
-        "international"
-      ],
-      "frequency": null,
-      "logo": "https://radio.alepou-radio.com/_alepou/assets/station.png",
-      "homepage": "https://alepou-radio.com/",
-      "streams": [
-        {
-          "url": "https://radio.alepou-radio.com/_alepou/source/1093023bc32030c78fdcc9b4797e9c5b/radio.mp3",
-          "codec": "mp3",
-          "bitrate": 0,
+          "bitrate": 256,
           "priority": 1
         }
       ],
@@ -2855,55 +3129,6 @@
           "url": "https://movementathens.out.airtime.pro/movementathens_a",
           "codec": "aac",
           "bitrate": 192,
-          "priority": 1
-        }
-      ],
-      "popularity": 9,
-      "featured": false
-    },
-    {
-      "id": "koukla",
-      "name": "Koukla",
-      "name_el": null,
-      "aliases": [],
-      "country": "GR",
-      "city": null,
-      "genres": [
-        "greek-pop"
-      ],
-      "frequency": null,
-      "logo": "https://koukla-radio.blogspot.com/favicon.ico",
-      "homepage": "https://koukla-radio.blogspot.com/",
-      "streams": [
-        {
-          "url": "https://stream-153.zeno.fm/c5jgbgfbh4pvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJjNWpnYmdmYmg0cHZ2IiwiaG9zdCI6InN0cmVhbS0xNTMuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6Ikh0RUxhQTAxVF9TQ1FoOFJyRlpwTUEiLCJpYXQiOjE3MjUwNDQyNDYsImV4cCI6MTcyNTA0NDMwNn0.ZGUJNfrosq5QDdZ4jUrIZ020-EkW8Fopfwn5jUxRHKk",
-          "codec": "mp3",
-          "bitrate": 128,
-          "priority": 1
-        }
-      ],
-      "popularity": 9,
-      "featured": false
-    },
-    {
-      "id": "om-ig-music",
-      "name": "oM.iG Music",
-      "name_el": null,
-      "aliases": [],
-      "country": "GR",
-      "city": null,
-      "genres": [
-        "laiko",
-        "greek-pop"
-      ],
-      "frequency": null,
-      "logo": null,
-      "homepage": "https://eu8.fastcast4u.com/start/omigmusic",
-      "streams": [
-        {
-          "url": "https://eu8.fastcast4u.com/proxy/omigmusic/stream",
-          "codec": "mp3",
-          "bitrate": 96,
           "priority": 1
         }
       ],
@@ -2938,23 +3163,24 @@
       "featured": false
     },
     {
-      "id": "real-fm",
-      "name": "Real FM",
+      "id": "real-97-8",
+      "name": "Real",
       "name_el": null,
-      "aliases": [
-        "Real"
-      ],
+      "aliases": [],
       "country": "GR",
-      "city": "Athens",
+      "city": null,
       "genres": [
-        "news-talk"
+        "international"
       ],
-      "frequency": null,
-      "logo": "https://images.app.goo.gl/3JWkxrf2H6izdz6i7",
-      "homepage": null,
+      "frequency": {
+        "value": 97.8,
+        "unit": "MHz"
+      },
+      "logo": null,
+      "homepage": "http://www.realfm.gr/",
       "streams": [
         {
-          "url": "https://realfm2.live24.gr/realfm",
+          "url": "https://realfm.live24.gr/realfm",
           "codec": "mp3",
           "bitrate": 192,
           "priority": 1
@@ -2964,35 +3190,8 @@
       "featured": false
     },
     {
-      "id": "karamela-92-4",
-      "name": "Karamela",
-      "name_el": null,
-      "aliases": [],
-      "country": "GR",
-      "city": null,
-      "genres": [
-        "greek-pop"
-      ],
-      "frequency": {
-        "value": 92.4,
-        "unit": "MHz"
-      },
-      "logo": null,
-      "homepage": "http://www.karamela924.gr/",
-      "streams": [
-        {
-          "url": "https://netradio.live24.gr/924fm-thess",
-          "codec": "mp3",
-          "bitrate": 128,
-          "priority": 1
-        }
-      ],
-      "popularity": 9,
-      "featured": false
-    },
-    {
-      "id": "radio-art-smooth-bossa-nova",
-      "name": "Radio Art - Smooth Bossa Nova",
+      "id": "easy-love",
+      "name": "Easy Love",
       "name_el": null,
       "aliases": [],
       "country": "GR",
@@ -3001,145 +3200,22 @@
         "international"
       ],
       "frequency": null,
-      "logo": "https://www.radioart.com/favicon.ico",
-      "homepage": "https://www.radioart.com/",
+      "logo": "https://api.soundis.gr/resized/streams/2024/01/09/3easy-love_1d87b4c2e649ccae5c8a5c483c217dcf.jpg?w=120&h=120&c=1",
+      "homepage": "https://www.soundis.gr/",
       "streams": [
         {
-          "url": "https://live.radioart.com/fSmooth_bossa_nova.mp3",
-          "codec": "mp3",
-          "bitrate": 96,
-          "priority": 1
-        }
-      ],
-      "popularity": 9,
-      "featured": false
-    },
-    {
-      "id": "rock-radio-the-night-of-the-following-day",
-      "name": "Rock Radio The Night Of The Following Day",
-      "name_el": null,
-      "aliases": [],
-      "country": "GR",
-      "city": null,
-      "genres": [
-        "international"
-      ],
-      "frequency": null,
-      "logo": null,
-      "homepage": "http://onlinerockradio.com/",
-      "streams": [
-        {
-          "url": "https://stream.onlinerockradio.com/perdxnk0xwzuv",
-          "codec": "mp3",
-          "bitrate": 128,
-          "priority": 1
-        }
-      ],
-      "popularity": 9,
-      "featured": false
-    },
-    {
-      "id": "radio-art-ethnic",
-      "name": "Radio Art - Ethnic",
-      "name_el": null,
-      "aliases": [],
-      "country": "GR",
-      "city": null,
-      "genres": [
-        "international"
-      ],
-      "frequency": null,
-      "logo": "https://www.radioart.com/images/channels/Ethnic.jpg",
-      "homepage": "https://www.radioart.com/",
-      "streams": [
-        {
-          "url": "https://live.radioart.com/fEthnic.mp3",
-          "codec": "mp3",
-          "bitrate": 96,
-          "priority": 1
-        }
-      ],
-      "popularity": 9,
-      "featured": false
-    },
-    {
-      "id": "kiss-98",
-      "name": "Kiss 98",
-      "name_el": null,
-      "aliases": [],
-      "country": "GR",
-      "city": null,
-      "genres": [
-        "international"
-      ],
-      "frequency": null,
-      "logo": null,
-      "homepage": "https://kiss98.gr/",
-      "streams": [
-        {
-          "url": "https://s6.onweb.gr:7029/stream",
-          "codec": "mp3",
-          "bitrate": 128,
-          "priority": 1
-        }
-      ],
-      "popularity": 9,
-      "featured": false
-    },
-    {
-      "id": "1st-greek-classical-flac-radio-lossless",
-      "name": "1st Greek Classical FLAC Radio Lossless",
-      "name_el": null,
-      "aliases": [],
-      "country": "GR",
-      "city": null,
-      "genres": [
-        "greek-pop"
-      ],
-      "frequency": null,
-      "logo": "https://newageradio.gr/1st_Greek_Classical_FLAC_Radio_2200x2200.png",
-      "homepage": "https://newageradio.gr/",
-      "streams": [
-        {
-          "url": "https://stream.newageradio.gr/listen/classical/radio.flac",
-          "codec": "ogg",
-          "bitrate": 128,
-          "priority": 1
-        }
-      ],
-      "popularity": 9,
-      "featured": false
-    },
-    {
-      "id": "rythmos",
-      "name": "Rythmos",
-      "name_el": "Ρυθμός",
-      "aliases": [
-        "Rythmos FM",
-        "Ρυθμός FM"
-      ],
-      "country": "GR",
-      "city": "Athens",
-      "genres": [
-        "greek-pop"
-      ],
-      "frequency": null,
-      "logo": null,
-      "homepage": "https://www.rythmosfm.gr/",
-      "streams": [
-        {
-          "url": "https://n01.radiojar.com/g4tyehk5yvduv.mp3",
+          "url": "https://n38a-eu.rcs.revma.com/bptnk55r4a0uv?rj-ttl=5&rj-tok=AAABnSFc6w8A1ss5-tQkut_jyA",
           "codec": "mp3",
           "bitrate": 0,
           "priority": 1
         }
       ],
       "popularity": 9,
-      "featured": true
+      "featured": false
     },
     {
-      "id": "galaxy-music-the-rock-metal-ballads",
-      "name": "Galaxy Music The Rock Metal Ballads",
+      "id": "aegean-vibes",
+      "name": "Aegean Vibes",
       "name_el": null,
       "aliases": [],
       "country": "GR",
@@ -3148,13 +3224,13 @@
         "international"
       ],
       "frequency": null,
-      "logo": "https://www.wix.com/favicon.ico",
-      "homepage": "https://alexiou.wixsite.com/radiogalaxy",
+      "logo": null,
+      "homepage": "https://aegeanvibes.online/",
       "streams": [
         {
-          "url": "https://stream-52.zeno.fm/fe300c1tpuhvv?zs=ecFJNTpkQXKgNdGJebEOUQ",
-          "codec": "mp3",
-          "bitrate": 128,
+          "url": "https://a9.asurahosting.com/listen/aegean_vibes/radio.mp3",
+          "codec": "aac",
+          "bitrate": 192,
           "priority": 1
         }
       ],
@@ -3162,50 +3238,26 @@
       "featured": false
     },
     {
-      "id": "focus-99-6",
-      "name": "Focus",
+      "id": "corfu-dee-jay-97-5",
+      "name": "Corfu Dee Jay",
       "name_el": null,
       "aliases": [],
       "country": "GR",
       "city": null,
       "genres": [
-        "news-talk"
+        "international"
       ],
       "frequency": {
-        "value": 99.6,
+        "value": 97.5,
         "unit": "MHz"
       },
       "logo": null,
-      "homepage": "http://focus-radio.gr/",
+      "homepage": "https://djradio.gr/",
       "streams": [
         {
-          "url": "https://cast.magicstreams.gr:9056/stream",
+          "url": "https://sh.onweb.gr:7083/stream?type=http&nocache=35812",
           "codec": "mp3",
-          "bitrate": 320,
-          "priority": 1
-        }
-      ],
-      "popularity": 9,
-      "featured": false
-    },
-    {
-      "id": "1st-greek-new-age-flac-radio-aac",
-      "name": "1st Greek New Age FLAC Radio AAC+",
-      "name_el": null,
-      "aliases": [],
-      "country": "GR",
-      "city": null,
-      "genres": [
-        "greek-pop"
-      ],
-      "frequency": null,
-      "logo": "https://newageradio.gr/Greek_New_Age_1200x1200.png",
-      "homepage": "https://newageradio.gr/",
-      "streams": [
-        {
-          "url": "https://stream.newageradio.gr/listen/hq/radio.aac",
-          "codec": "aac",
-          "bitrate": 320,
+          "bitrate": 192,
           "priority": 1
         }
       ],
@@ -3237,23 +3289,23 @@
       "featured": false
     },
     {
-      "id": "chordix-radio",
-      "name": "CHORDIX RADIO",
+      "id": "action-24",
+      "name": "Action 24",
       "name_el": null,
       "aliases": [],
       "country": "GR",
       "city": null,
       "genres": [
-        "international"
+        "news-talk"
       ],
       "frequency": null,
-      "logo": "https://assets.clrd.net/uploads/logos/autodj/01a03d87-8851-78a6-9944-0da08c3be37b/5466cb00-13bf-472b-a48a-e99c6bae3b03-master-512x512.png",
-      "homepage": "https://chordixradio.com/",
+      "logo": "https://resources.live24.gr/resources/images/stations/e3b52bad-8dbf-4347-9ec5-ddda79bbe1a5.png",
+      "homepage": "https://www.action24.gr/",
       "streams": [
         {
-          "url": "https://icy.cloudrad.io/8c3be37b",
-          "codec": "mp3",
-          "bitrate": 128,
+          "url": "https://push-int.siliconweb.com/actionlive/actiontv/icecast.audio",
+          "codec": "aac",
+          "bitrate": 56,
           "priority": 1
         }
       ],
@@ -3261,174 +3313,24 @@
       "featured": false
     },
     {
-      "id": "εμπνευση",
-      "name": "Έμπνευση",
-      "name_el": "Έμπνευση",
+      "id": "ηπειροσ-94-5",
+      "name": "Ήπειρος",
+      "name_el": "Ήπειρος",
       "aliases": [],
       "country": "GR",
       "city": null,
-      "genres": [
-        "international"
-      ],
-      "frequency": null,
-      "logo": "https://www.empneusi.gr/wp-content/uploads/2018/08/cropped-empneusi-512x512-180x180.png",
-      "homepage": "https://www.empneusi.gr/",
-      "streams": [
-        {
-          "url": "https://stream.radiojar.com/2rsrhmepefq?1550062662",
-          "codec": "mp3",
-          "bitrate": 0,
-          "priority": 1
-        }
-      ],
-      "popularity": 8,
-      "featured": false
-    },
-    {
-      "id": "nostos-100-6",
-      "name": "Nostos",
-      "name_el": null,
-      "aliases": [],
-      "country": "GR",
-      "city": null,
-      "genres": [
-        "international"
-      ],
-      "frequency": {
-        "value": 100.6,
-        "unit": "MHz"
-      },
-      "logo": null,
-      "homepage": "http://www.nostosradio.gr/",
-      "streams": [
-        {
-          "url": "https://neos.win:37878/stream?type=.mp3?ver=325606",
-          "codec": "mp3",
-          "bitrate": 192,
-          "priority": 1
-        }
-      ],
-      "popularity": 8,
-      "featured": false
-    },
-    {
-      "id": "δρομοσ-89-8",
-      "name": "ΔΡΟΜΟΣ",
-      "name_el": "ΔΡΟΜΟΣ",
-      "aliases": [],
-      "country": "GR",
-      "city": "Athens",
       "genres": [
         "greek-pop"
       ],
       "frequency": {
-        "value": 89.8,
-        "unit": "MHz"
-      },
-      "logo": "https://www.dromosfm.gr/wp-content/uploads/2016/09/favicon.ico",
-      "homepage": "https://www.dromosfm.gr/",
-      "streams": [
-        {
-          "url": "https://n07-eu1.rcs.revma.com/10q3enqxbfhvv",
-          "codec": "aac",
-          "bitrate": 0,
-          "priority": 1
-        }
-      ],
-      "popularity": 8,
-      "featured": false
-    },
-    {
-      "id": "libero-107-4",
-      "name": "Libero",
-      "name_el": null,
-      "aliases": [],
-      "country": "GR",
-      "city": null,
-      "genres": [
-        "international"
-      ],
-      "frequency": {
-        "value": 107.4,
+        "value": 94.5,
         "unit": "MHz"
       },
       "logo": null,
-      "homepage": "https://libero.fm/",
+      "homepage": "https://www.facebook.com/radioepirus945/",
       "streams": [
         {
-          "url": "https://radio.libero.fm:10750/live?1697856170939",
-          "codec": "mp3",
-          "bitrate": 64,
-          "priority": 1
-        }
-      ],
-      "popularity": 8,
-      "featured": false
-    },
-    {
-      "id": "must-cafe-gr",
-      "name": "Must Cafe GR",
-      "name_el": null,
-      "aliases": [],
-      "country": "GR",
-      "city": null,
-      "genres": [
-        "international"
-      ],
-      "frequency": null,
-      "logo": "https://app.radiomustathens.com/assets/artwork_must_cafe.png",
-      "homepage": "https://radiomustathens.com/",
-      "streams": [
-        {
-          "url": "https://stream.radiomustathens.com/must-cafe?app=true&refer=",
-          "codec": "mp3",
-          "bitrate": 192,
-          "priority": 1
-        }
-      ],
-      "popularity": 8,
-      "featured": false
-    },
-    {
-      "id": "electronica-vibes-pirate-radio-gr",
-      "name": "Electronica Vibes - Pirate Radio GR",
-      "name_el": null,
-      "aliases": [],
-      "country": "GR",
-      "city": null,
-      "genres": [
-        "international"
-      ],
-      "frequency": null,
-      "logo": "https://piratefm.net/electronica-vibes-pirate-radio-gr/wp-content/uploads/2024/10/cropped-electronica.jpg",
-      "homepage": "https://piratefm.net/electronica-vibes-pirate-radio-gr/",
-      "streams": [
-        {
-          "url": "https://live.piratefm.net/electronica_vibes",
-          "codec": "mp3",
-          "bitrate": 192,
-          "priority": 1
-        }
-      ],
-      "popularity": 8,
-      "featured": false
-    },
-    {
-      "id": "mondo-bongo-radio",
-      "name": "Mondo Bongo Radio",
-      "name_el": null,
-      "aliases": [],
-      "country": "GR",
-      "city": null,
-      "genres": [
-        "international"
-      ],
-      "frequency": null,
-      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzLk8rbRpsh8wM4UNRqW5TN_gy6WKx-weWDbuU50tyHk4v_pMYy_YfwtI&s=10",
-      "homepage": "https://www.mondobongoradio.com/",
-      "streams": [
-        {
-          "url": "https://cast.mndbng.com/listen/mondobongo/radio.mp3",
+          "url": "https://rdst.win:59450/stream",
           "codec": "mp3",
           "bitrate": 320,
           "priority": 1
@@ -3438,102 +3340,24 @@
       "featured": false
     },
     {
-      "id": "aegean-vibes",
-      "name": "Aegean Vibes",
-      "name_el": null,
+      "id": "τακησ",
+      "name": "Τάκης",
+      "name_el": "Τάκης",
       "aliases": [],
       "country": "GR",
       "city": null,
       "genres": [
-        "international"
-      ],
-      "frequency": null,
-      "logo": null,
-      "homepage": "https://aegeanvibes.online/",
-      "streams": [
-        {
-          "url": "https://a9.asurahosting.com/listen/aegean_vibes/radio.mp3",
-          "codec": "aac",
-          "bitrate": 192,
-          "priority": 1
-        }
-      ],
-      "popularity": 8,
-      "featured": false
-    },
-    {
-      "id": "γνωμη-93-7",
-      "name": "Γνώμη",
-      "name_el": "Γνώμη",
-      "aliases": [],
-      "country": "GR",
-      "city": null,
-      "genres": [
-        "news-talk",
+        "laiko",
         "greek-pop"
       ],
-      "frequency": {
-        "value": 93.7,
-        "unit": "MHz"
-      },
-      "logo": "https://liveonlineradio.net/wp-content/uploads/2012/09/radio-gnomi-937-1.jpg",
-      "homepage": "https://www.gnominet.gr/",
-      "streams": [
-        {
-          "url": "https://ice.greekstream.net/gnomi",
-          "codec": "mp3",
-          "bitrate": 160,
-          "priority": 1
-        }
-      ],
-      "popularity": 8,
-      "featured": false
-    },
-    {
-      "id": "corfu-dee-jay-97-5",
-      "name": "Corfu Dee Jay",
-      "name_el": null,
-      "aliases": [],
-      "country": "GR",
-      "city": null,
-      "genres": [
-        "international"
-      ],
-      "frequency": {
-        "value": 97.5,
-        "unit": "MHz"
-      },
-      "logo": null,
-      "homepage": "https://djradio.gr/",
-      "streams": [
-        {
-          "url": "https://sh.onweb.gr:7083/stream?type=http&nocache=35812",
-          "codec": "mp3",
-          "bitrate": 192,
-          "priority": 1
-        }
-      ],
-      "popularity": 8,
-      "featured": false
-    },
-    {
-      "id": "smooth-radio-thessaloniki",
-      "name": "Smooth Radio Thessaloniki",
-      "name_el": null,
-      "aliases": [],
-      "country": "GR",
-      "city": null,
-      "genres": [
-        "international"
-      ],
       "frequency": null,
       "logo": null,
-      "homepage": "http://smooth.radiostation.gr/",
+      "homepage": "http://radiotakhs.com/",
       "streams": [
         {
-          "url": "https://solid9.streamupsolutions.com/proxy/lrazisyb?mp=/live",
-          "codec": "aac",
-          "bitrate": 128,
+          "url": "https://i9.streams.ovh/sc/radiotak/stream",
+          "codec": "mp3",
+          "bitrate": 320,
           "priority": 1
         }
       ],
@@ -3541,8 +3365,8 @@
       "featured": false
     },
     {
-      "id": "love-fm-gr",
-      "name": "Love FM GR",
+      "id": "koukla",
+      "name": "Koukla",
       "name_el": null,
       "aliases": [],
       "country": "GR",
@@ -3551,11 +3375,11 @@
         "greek-pop"
       ],
       "frequency": null,
-      "logo": "https://www.lovefm.gr/images/new%20logo%2003.jpg?crc=3788049184",
-      "homepage": "https://www.lovefm.gr/",
+      "logo": "https://koukla-radio.blogspot.com/favicon.ico",
+      "homepage": "https://koukla-radio.blogspot.com/",
       "streams": [
         {
-          "url": "https://radio.1055rock.gr:32669/live",
+          "url": "https://stream-153.zeno.fm/c5jgbgfbh4pvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJjNWpnYmdmYmg0cHZ2IiwiaG9zdCI6InN0cmVhbS0xNTMuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6Ikh0RUxhQTAxVF9TQ1FoOFJyRlpwTUEiLCJpYXQiOjE3MjUwNDQyNDYsImV4cCI6MTcyNTA0NDMwNn0.ZGUJNfrosq5QDdZ4jUrIZ020-EkW8Fopfwn5jUxRHKk",
           "codec": "mp3",
           "bitrate": 128,
           "priority": 1
@@ -3565,23 +3389,23 @@
       "featured": false
     },
     {
-      "id": "ορθοδοξιααγιοσπαισιοσ",
-      "name": "Ορθοδοξία Άγιος Παϊσιος",
-      "name_el": "Ορθοδοξία Άγιος Παϊσιος",
+      "id": "happy-104",
+      "name": "Happy 104",
+      "name_el": null,
       "aliases": [],
       "country": "GR",
       "city": null,
       "genres": [
-        "greek-pop"
+        "international"
       ],
       "frequency": null,
-      "logo": "https://rasp35.ddnsfree.com/icons/pss.jpg",
-      "homepage": "https://rasp35.ddnsfree.com/",
+      "logo": "https://resources.live24.gr/resources/images/stations/b645533c-e045-47a4-a26c-68ff22064b7c.png",
+      "homepage": "https://www.happy104.gr/",
       "streams": [
         {
-          "url": "https://rasp35.ddnsfree.com:3535/pss",
+          "url": "https://ath10400fm.live24.gr/ath10400fm",
           "codec": "mp3",
-          "bitrate": 32,
+          "bitrate": 192,
           "priority": 1
         }
       ],
@@ -3589,8 +3413,32 @@
       "featured": false
     },
     {
-      "id": "notes",
-      "name": "Notes",
+      "id": "b-side-radio",
+      "name": "B-Side Radio",
+      "name_el": null,
+      "aliases": [],
+      "country": "GR",
+      "city": null,
+      "genres": [
+        "international"
+      ],
+      "frequency": null,
+      "logo": "https://ui-avatars.com/api/?name=B-Side+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+      "homepage": null,
+      "streams": [
+        {
+          "url": "https://stream.radiojar.com/t9s29c2d33bwv",
+          "codec": "mp3",
+          "bitrate": 0,
+          "priority": 1
+        }
+      ],
+      "popularity": 8,
+      "featured": false
+    },
+    {
+      "id": "laiko-107",
+      "name": "Laiko 107",
       "name_el": null,
       "aliases": [],
       "country": "GR",
@@ -3601,27 +3449,21 @@
       ],
       "frequency": null,
       "logo": null,
-      "homepage": "https://www.radionotes.eu/",
+      "homepage": "http://www.facebook.com/laiko.radiofono.1",
       "streams": [
         {
-          "url": "https://solid33.streamupsolutions.com/proxy/evllufwn?mp=//stream",
-          "codec": "mp3",
-          "bitrate": 192,
-          "priority": 1
-        },
-        {
-          "url": "https://neos.win:48720/stream",
+          "url": "https://stream-19.zeno.fm/58uqx820dnzuv?zs=OPfJ6wakTOq-2IVqejRhMg",
           "codec": "mp3",
           "bitrate": 128,
-          "priority": 2
+          "priority": 1
         }
       ],
       "popularity": 8,
       "featured": false
     },
     {
-      "id": "ekfrasi",
-      "name": "Ekfrasi",
+      "id": "ark-of-rare-sounds",
+      "name": "Ark of Rare Sounds",
       "name_el": null,
       "aliases": [],
       "country": "GR",
@@ -3630,20 +3472,188 @@
         "international"
       ],
       "frequency": null,
-      "logo": "https://radioekfrasi.gr/favicon.ico",
-      "homepage": "https://radioekfrasi.gr/",
+      "logo": "https://resources.live24.gr/resources/images/stations/ce967fa1-8e11-463a-864a-1e583c13b067.png",
+      "homepage": "https://a4.asurahosting.com/public/arkofraresounds",
       "streams": [
         {
-          "url": "https://neos.win:59340/stream",
+          "url": "https://a4.asurahosting.com/listen/arkofraresounds/radio.mp3",
+          "codec": "mp3",
+          "bitrate": 320,
+          "priority": 1
+        }
+      ],
+      "popularity": 8,
+      "featured": false
+    },
+    {
+      "id": "ble-93-3",
+      "name": "Ble Κοζάνη",
+      "name_el": "Ble Κοζάνη",
+      "aliases": [],
+      "country": "GR",
+      "city": null,
+      "genres": [
+        "greek-pop"
+      ],
+      "frequency": {
+        "value": 93.3,
+        "unit": "MHz"
+      },
+      "logo": "https://resources.live24.gr/resources/images/stations/bd0f2136-2606-47a1-b702-273144447c15.jpg",
+      "homepage": "https://www.ble.fm/",
+      "streams": [
+        {
+          "url": "https://radio.lancom.gr:9004/stream3?1706990199741",
           "codec": "mp3",
           "bitrate": 128,
           "priority": 1
-        },
+        }
+      ],
+      "popularity": 8,
+      "featured": false
+    },
+    {
+      "id": "karamela-92-4",
+      "name": "Karamela",
+      "name_el": null,
+      "aliases": [],
+      "country": "GR",
+      "city": null,
+      "genres": [
+        "greek-pop"
+      ],
+      "frequency": {
+        "value": 92.4,
+        "unit": "MHz"
+      },
+      "logo": null,
+      "homepage": "http://www.karamela924.gr/",
+      "streams": [
         {
-          "url": "https://s13.myradiostream.com/:40902/listen.mp3",
+          "url": "https://netradio.live24.gr/924fm-thess",
           "codec": "mp3",
           "bitrate": 128,
-          "priority": 2
+          "priority": 1
+        }
+      ],
+      "popularity": 8,
+      "featured": false
+    },
+    {
+      "id": "mi-sex",
+      "name": "MI SEX",
+      "name_el": null,
+      "aliases": [],
+      "country": "GR",
+      "city": null,
+      "genres": [
+        "international"
+      ],
+      "frequency": null,
+      "logo": "https://ui-avatars.com/api/?name=MI+SEX&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+      "homepage": null,
+      "streams": [
+        {
+          "url": "https://stream.zeno.fm/1r5idsxpeeltv",
+          "codec": "mp3",
+          "bitrate": 128,
+          "priority": 1
+        }
+      ],
+      "popularity": 8,
+      "featured": false
+    },
+    {
+      "id": "ορθοδοξιαπαναγοπουλοσ",
+      "name": "Ορθοδοξία Παναγόπουλος",
+      "name_el": "Ορθοδοξία Παναγόπουλος",
+      "aliases": [],
+      "country": "GR",
+      "city": null,
+      "genres": [
+        "greek-pop"
+      ],
+      "frequency": null,
+      "logo": "https://rasp35.ddnsfree.com/icons/pngpls.jpg",
+      "homepage": "https://rasp35.ddnsfree.com/",
+      "streams": [
+        {
+          "url": "https://rasp35.ddnsfree.com:3535/pngpls",
+          "codec": "mp3",
+          "bitrate": 32,
+          "priority": 1
+        }
+      ],
+      "popularity": 8,
+      "featured": false
+    },
+    {
+      "id": "ορθοδοξιασωτηροπουλοσ",
+      "name": "Ορθοδοξία Σωτηρόπουλος",
+      "name_el": "Ορθοδοξία Σωτηρόπουλος",
+      "aliases": [],
+      "country": "GR",
+      "city": null,
+      "genres": [
+        "greek-pop"
+      ],
+      "frequency": null,
+      "logo": "https://rasp35.ddnsfree.com/icons/strpls.jpg",
+      "homepage": "https://rasp35.ddnsfree.com/",
+      "streams": [
+        {
+          "url": "https://rasp35.ddnsfree.com:3535/strpls",
+          "codec": "mp3",
+          "bitrate": 32,
+          "priority": 1
+        }
+      ],
+      "popularity": 8,
+      "featured": false
+    },
+    {
+      "id": "easy-chill",
+      "name": "Easy Chill",
+      "name_el": null,
+      "aliases": [],
+      "country": "GR",
+      "city": null,
+      "genres": [
+        "international"
+      ],
+      "frequency": null,
+      "logo": "https://api.soundis.gr/resized/streams/2024/01/09/4easy-chill_a2bc639a880f6723980b9d5090b6ae60.jpg?w=120&h=120&c=1",
+      "homepage": "https://www.soundis.gr/",
+      "streams": [
+        {
+          "url": "https://n23a-eu.rcs.revma.com/qzzyq25r4a0uv?rj-ttl=5&rj-tok=AAABnSFlqbcAYnB2Hy7gBDYntg",
+          "codec": "mp3",
+          "bitrate": 0,
+          "priority": 1
+        }
+      ],
+      "popularity": 8,
+      "featured": false
+    },
+    {
+      "id": "radio-art-cuban",
+      "name": "Radio Art - Cuban",
+      "name_el": null,
+      "aliases": [],
+      "country": "GR",
+      "city": null,
+      "genres": [
+        "international"
+      ],
+      "frequency": null,
+      "logo": "https://www.radioart.com/images/channels/Cuban_lounge.jpg",
+      "homepage": "https://www.radioart.com/",
+      "streams": [
+        {
+          "url": "https://live.radioart.com/fCuban_lounge.mp3",
+          "codec": "mp3",
+          "bitrate": 96,
+          "priority": 1
         }
       ],
       "popularity": 8,
